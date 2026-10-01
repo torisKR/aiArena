@@ -1,0 +1,3 @@
+PASS cold launch 1: release PID 13516 alive and resumed
+PASS cold launch 2: release PID 13606 alive and resumed
+PASS cold launch 3: release PID 13690 alive and resumed

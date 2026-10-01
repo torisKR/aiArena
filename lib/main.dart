@@ -16,7 +16,7 @@ import 'story/campaign_controller.dart';
 import 'story/story_catalog.dart';
 import 'l10n/l10n.dart';
 import 'services/ads/ad_service.dart';
-import 'services/billing/billing_configuration.dart';
+import 'services/billing/revenuecat_billing_controller.dart';
 import 'services/audio/game_audio_service.dart';
 import 'services/ads/admob_ad_service.dart';
 import 'services/analytics/analytics_event.dart';
@@ -40,7 +40,9 @@ Future<void> main() async {
   final runtime = await TokenfrontRuntime.restore(
     platform: ClientPlatform.android,
     adAdapter: adService,
-    billing: const BillingConfiguration.environment().createController(),
+    billing: RevenueCatBillingController(
+      apiKey: 'goog_ddbVdutvGkNppLcstaUYKJfnUXm',
+    ),
   );
   runApp(
     LaunchSplash(
@@ -341,6 +343,8 @@ class _TokenfrontRootState extends State<TokenfrontRoot>
       context: context,
       wallet: runtime.wallet,
       onWalletChanged: runtime.notifyEconomyChanged,
+      onClaimRewardedBonus: () =>
+          runtime.claimLobbyRewardedBonus(bonusAmount: 100),
     );
   }
 

@@ -1,0 +1,50 @@
+--------- beginning of main
+09-21 23:21:24.473 12918 12918 I Zygote  : Process 12918 created for com.toris.tokenfront.tokenfront
+09-21 23:21:24.473 12918 12918 I ront.tokenfront: Using generational CollectorTypeCMC GC.
+09-21 23:21:24.510 12918 12918 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+09-21 23:21:24.577 12918 12918 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+09-21 23:21:24.577 12918 12918 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+09-21 23:21:24.578 12918 12918 W ront.tokenfront: Failed to find entry 'classes.dex': Entry not found
+09-21 23:21:24.578 12918 12918 W ront.tokenfront: Failed to find entry 'classes.dex': Entry not found
+09-21 23:21:24.578 12918 12918 W ront.tokenfront: Failed to find entry 'classes.dex': Entry not found
+09-21 23:21:24.579 12918 12918 D nativeloader: Configuring clns-9 for other apk /data/app/~~DTtN4n4JUTRxJeIGg0Bv4A==/com.toris.tokenfront.tokenfront-SxFpoqNnV0A1znwq18letg==/base.apk:/data/app/~~DTtN4n4JUTRxJeIGg0Bv4A==/com.toris.tokenfront.tokenfront-SxFpoqNnV0A1znwq18letg==/split_config.arm64_v8a.apk:/data/app/~~DTtN4n4JUTRxJeIGg0Bv4A==/com.toris.tokenfront.tokenfront-SxFpoqNnV0A1znwq18letg==/split_config.en.apk:/data/app/~~DTtN4n4JUTRxJeIGg0Bv4A==/com.toris.tokenfront.tokenfront-SxFpoqNnV0A1znwq18letg==/split_config.xxhdpi.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~DTtN4n4JUTRxJeIGg0Bv4A==/com.toris.tokenfront.tokenfront-SxFpoqNnV0A1znwq18letg==/lib/arm64:/data/app/~~DTtN4n4JUTRxJeIGg0Bv4A==/com.toris.tokenfront.tokenfront-SxFpoqNnV0A1znwq18letg==/base.apk!/lib/arm64-v8a:/data/app/~~DTtN4n4JUTRxJeIGg0Bv4A==/com.toris.tokenfront.tokenfront-SxFpoqNnV0A1znwq18letg==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~DTtN4n4JUTRxJeIGg0Bv4A==/com.toris.tokenfront.tokenfront-SxFpoqNnV0A1znwq18letg==/split_config.en.apk!/lib/arm
+09-21 23:21:24.607 12918 12918 V GraphicsEnvironment: Currently set values for:
+09-21 23:21:24.607 12918 12918 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+09-21 23:21:24.607 12918 12918 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+09-21 23:21:24.607 12918 12918 V GraphicsEnvironment: com.toris.tokenfront.tokenfront is not listed in per-application setting
+09-21 23:21:24.607 12918 12918 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+09-21 23:21:24.612 12918 12918 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+09-21 23:21:24.626 12918 12918 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+09-21 23:21:24.629 12918 12918 D AndroidRuntime: Shutting down VM
+--------- beginning of crash
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: FATAL EXCEPTION: main
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: Process: com.toris.tokenfront.tokenfront, PID: 12918
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: java.lang.RuntimeException: Unable to get provider androidx.startup.InitializationProvider
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9191)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:8668)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8293)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2761)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:296)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:397)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: Caused by: a2.c: java.lang.RuntimeException: Failed to create an instance of androidx.work.impl.WorkDatabase
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at a2.a.b(r8-map-id-b0f34abfb4fb9477da017905dca19945b46aeb774ef964fcf8cf2843f4dc32d3:105)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at a2.a.a(r8-map-id-b0f34abfb4fb9477da017905dca19945b46aeb774ef964fcf8cf2843f4dc32d3:84)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at androidx.startup.InitializationProvider.onCreate(r8-map-id-b0f34abfb4fb9477da017905dca19945b46aeb774ef964fcf8cf2843f4dc32d3:55)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2695)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.content.ContentProvider.attachInfo(ContentProvider.java:2664)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at android.app.ActivityThread.installProvider(ActivityThread.java:9188)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	... 12 more
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: Caused by: java.lang.RuntimeException: Failed to create an instance of androidx.work.impl.WorkDatabase
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at q2.k.<init>(r8-map-id-b0f34abfb4fb9477da017905dca19945b46aeb774ef964fcf8cf2843f4dc32d3:591)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at q2.k.c(r8-map-id-b0f34abfb4fb9477da017905dca19945b46aeb774ef964fcf8cf2843f4dc32d3:44)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at androidx.work.WorkManagerInitializer.b(r8-map-id-b0f34abfb4fb9477da017905dca19945b46aeb774ef964fcf8cf2843f4dc32d3:27)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	at a2.a.b(r8-map-id-b0f34abfb4fb9477da017905dca19945b46aeb774ef964fcf8cf2843f4dc32d3:92)
+09-21 23:21:24.630 12918 12918 E AndroidRuntime: 	... 17 more
+09-21 23:21:24.637 12918 12918 I Process : Sending signal. PID: 12918 SIG: 9

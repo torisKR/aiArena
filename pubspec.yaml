@@ -41,6 +41,7 @@ dependencies:
   google_mobile_ads: 9.1.0
   in_app_purchase: 3.3.1
   dart_jsonwebtoken: ^3.4.1
+  purchases_flutter: ^10.13.1
 
 dev_dependencies:
   flutter_test:

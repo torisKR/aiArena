@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.toris.tokenfront.tokenfront/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.toris.tokenfront.tokenfront/.MainActivity
+TotalTime: 1356
+WaitTime: 1359
+Complete

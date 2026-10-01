@@ -288,7 +288,8 @@ final class PolicyAdService implements AdService {
 
   @override
   Future<AdResult> showRewarded(AdRequestContext request) async {
-    if (request.surface != AdSurface.result) {
+    if (request.surface != AdSurface.result &&
+        request.surface != AdSurface.lobby) {
       return const AdResult(AdStatus.skippedPolicy);
     }
     if (_rewardedAdsShown >= maxRewardedAds) {

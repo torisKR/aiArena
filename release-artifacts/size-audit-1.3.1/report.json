@@ -1,0 +1,4873 @@
+{
+  "before": {
+    "path": "/Users/toris/projects/aiArena/release-artifacts/monetization-preview/app-release-1.3.0-1789986566.aab",
+    "aab_bytes": 65613390,
+    "sha256": "992bf3820487620869880e33e2c11eae925284dfdcf95991a60a80e3901ce85a",
+    "split_apk_bytes": 30624321,
+    "split_content_uncompressed_bytes": 30844751,
+    "zip_entries": [
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libapp.so.sym",
+        "uncompressed": 7867728,
+        "compressed": 3003021
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libdartjni.so.sym",
+        "uncompressed": 152216,
+        "compressed": 30975
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libflutter.so.sym",
+        "uncompressed": 18514696,
+        "compressed": 6718270
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libapp.so.sym",
+        "uncompressed": 8453176,
+        "compressed": 3311315
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libdartjni.so.sym",
+        "uncompressed": 104156,
+        "compressed": 30382
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libflutter.so.sym",
+        "uncompressed": 13631984,
+        "compressed": 5786724
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libapp.so.sym",
+        "uncompressed": 7998680,
+        "compressed": 3051081
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libdartjni.so.sym",
+        "uncompressed": 126280,
+        "compressed": 29912
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libflutter.so.sym",
+        "uncompressed": 17597312,
+        "compressed": 6530169
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.gradle/app-metadata.properties",
+        "uncompressed": 56,
+        "compressed": 51
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.libraries/dependencies.pb",
+        "uncompressed": 15234,
+        "compressed": 8651
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.obfuscation/proguard.map",
+        "uncompressed": 45712728,
+        "compressed": 3448708
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.profiles/baseline.prof",
+        "uncompressed": 1244,
+        "compressed": 1249
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.profiles/baseline.profm",
+        "uncompressed": 250,
+        "compressed": 255
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools/r8.json",
+        "uncompressed": 1430,
+        "compressed": 550
+      },
+      {
+        "path": "BundleConfig.pb",
+        "uncompressed": 628,
+        "compressed": 271
+      },
+      {
+        "path": "base/assets.pb",
+        "uncompressed": 277,
+        "compressed": 119
+      },
+      {
+        "path": "base/assets/flutter_assets/AssetManifest.bin",
+        "uncompressed": 776,
+        "compressed": 217
+      },
+      {
+        "path": "base/assets/flutter_assets/FontManifest.json",
+        "uncompressed": 208,
+        "compressed": 111
+      },
+      {
+        "path": "base/assets/flutter_assets/NOTICES.Z",
+        "uncompressed": 108941,
+        "compressed": 107361
+      },
+      {
+        "path": "base/assets/flutter_assets/NativeAssetsManifest.json",
+        "uncompressed": 45,
+        "compressed": 47
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/audio/README.md",
+        "uncompressed": 282,
+        "compressed": 189
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/audio/dash.wav",
+        "uncompressed": 12426,
+        "compressed": 8884
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/audio/impact.wav",
+        "uncompressed": 8016,
+        "compressed": 6158
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/audio/relay.wav",
+        "uncompressed": 24774,
+        "compressed": 17676
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/blender/tokenfront_keyart.png",
+        "uncompressed": 1576013,
+        "compressed": 1576284
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/images/logo_image.png",
+        "uncompressed": 1907050,
+        "compressed": 1894022
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/images/splah_image.png",
+        "uncompressed": 2096907,
+        "compressed": 2083961
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/images/tokenfront_token_atlas.json",
+        "uncompressed": 456,
+        "compressed": 153
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/images/tokenfront_token_atlas.png",
+        "uncompressed": 10423,
+        "compressed": 10381
+      },
+      {
+        "path": "base/assets/flutter_assets/fonts/MaterialIcons-Regular.otf",
+        "uncompressed": 2696,
+        "compressed": 1726
+      },
+      {
+        "path": "base/assets/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
+        "uncompressed": 257628,
+        "compressed": 115944
+      },
+      {
+        "path": "base/assets/flutter_assets/shaders/ink_sparkle.frag",
+        "uncompressed": 21856,
+        "compressed": 5275
+      },
+      {
+        "path": "base/assets/flutter_assets/shaders/stretch_effect.frag",
+        "uncompressed": 17624,
+        "compressed": 3499
+      },
+      {
+        "path": "base/dex/classes.dex",
+        "uncompressed": 5667044,
+        "compressed": 2686023
+      },
+      {
+        "path": "base/lib/arm64-v8a/libapp.so",
+        "uncompressed": 6882192,
+        "compressed": 2755973
+      },
+      {
+        "path": "base/lib/arm64-v8a/libdartjni.so",
+        "uncompressed": 124592,
+        "compressed": 23705
+      },
+      {
+        "path": "base/lib/arm64-v8a/libdatastore_shared_counter.so",
+        "uncompressed": 7112,
+        "compressed": 2630
+      },
+      {
+        "path": "base/lib/arm64-v8a/libflutter.so",
+        "uncompressed": 11581856,
+        "compressed": 5409726
+      },
+      {
+        "path": "base/lib/armeabi-v7a/libapp.so",
+        "uncompressed": 7619148,
+        "compressed": 3066870
+      },
+      {
+        "path": "base/lib/armeabi-v7a/libdartjni.so",
+        "uncompressed": 76660,
+        "compressed": 21902
+      },
+      {
+        "path": "base/lib/armeabi-v7a/libdatastore_shared_counter.so",
+        "uncompressed": 4416,
+        "compressed": 2033
+      },
+      {
+        "path": "base/lib/armeabi-v7a/libflutter.so",
+        "uncompressed": 8453804,
+        "compressed": 4675116
+      },
+      {
+        "path": "base/lib/x86_64/libapp.so",
+        "uncompressed": 7013264,
+        "compressed": 2800721
+      },
+      {
+        "path": "base/lib/x86_64/libdartjni.so",
+        "uncompressed": 108464,
+        "compressed": 25284
+      },
+      {
+        "path": "base/lib/x86_64/libdatastore_shared_counter.so",
+        "uncompressed": 6224,
+        "compressed": 2320
+      },
+      {
+        "path": "base/lib/x86_64/libflutter.so",
+        "uncompressed": 12859464,
+        "compressed": 5553062
+      },
+      {
+        "path": "base/manifest/AndroidManifest.xml",
+        "uncompressed": 29311,
+        "compressed": 6203
+      },
+      {
+        "path": "base/native.pb",
+        "uncompressed": 68,
+        "compressed": 55
+      },
+      {
+        "path": "base/res/anim-v21/fragment_fast_out_extra_slow_in.xml",
+        "uncompressed": 230,
+        "compressed": 144
+      },
+      {
+        "path": "base/res/anim/abc_tooltip_enter.xml",
+        "uncompressed": 536,
+        "compressed": 248
+      },
+      {
+        "path": "base/res/anim/abc_tooltip_exit.xml",
+        "uncompressed": 536,
+        "compressed": 249
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_checked_box_inner_merged_animation.xml",
+        "uncompressed": 2923,
+        "compressed": 730
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_checked_box_outer_merged_animation.xml",
+        "uncompressed": 5501,
+        "compressed": 889
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_checked_icon_null_animation.xml",
+        "uncompressed": 2495,
+        "compressed": 456
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_unchecked_box_inner_merged_animation.xml",
+        "uncompressed": 4686,
+        "compressed": 799
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_unchecked_check_path_merged_animation.xml",
+        "uncompressed": 3312,
+        "compressed": 821
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_unchecked_icon_null_animation.xml",
+        "uncompressed": 2479,
+        "compressed": 455
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_off_mtrl_dot_group_animation.xml",
+        "uncompressed": 3659,
+        "compressed": 534
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_off_mtrl_ring_outer_animation.xml",
+        "uncompressed": 3899,
+        "compressed": 597
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_off_mtrl_ring_outer_path_animation.xml",
+        "uncompressed": 1884,
+        "compressed": 446
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_on_mtrl_dot_group_animation.xml",
+        "uncompressed": 3659,
+        "compressed": 531
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_on_mtrl_ring_outer_animation.xml",
+        "uncompressed": 3659,
+        "compressed": 541
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_on_mtrl_ring_outer_path_animation.xml",
+        "uncompressed": 1942,
+        "compressed": 506
+      },
+      {
+        "path": "base/res/animator/fragment_close_enter.xml",
+        "uncompressed": 2133,
+        "compressed": 488
+      },
+      {
+        "path": "base/res/animator/fragment_close_exit.xml",
+        "uncompressed": 2133,
+        "compressed": 486
+      },
+      {
+        "path": "base/res/animator/fragment_fade_enter.xml",
+        "uncompressed": 543,
+        "compressed": 248
+      },
+      {
+        "path": "base/res/animator/fragment_fade_exit.xml",
+        "uncompressed": 543,
+        "compressed": 247
+      },
+      {
+        "path": "base/res/animator/fragment_open_enter.xml",
+        "uncompressed": 2135,
+        "compressed": 486
+      },
+      {
+        "path": "base/res/animator/fragment_open_exit.xml",
+        "uncompressed": 2135,
+        "compressed": 483
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_btn_checkable.xml",
+        "uncompressed": 814,
+        "compressed": 322
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_default.xml",
+        "uncompressed": 1753,
+        "compressed": 437
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_edittext.xml",
+        "uncompressed": 898,
+        "compressed": 326
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_seek_thumb.xml",
+        "uncompressed": 601,
+        "compressed": 256
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_spinner.xml",
+        "uncompressed": 898,
+        "compressed": 326
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_switch_track.xml",
+        "uncompressed": 935,
+        "compressed": 330
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+        "uncompressed": 272,
+        "compressed": 163
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "uncompressed": 227,
+        "compressed": 232
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "uncompressed": 404,
+        "compressed": 409
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "uncompressed": 464,
+        "compressed": 469
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "uncompressed": 563,
+        "compressed": 568
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "uncompressed": 1096,
+        "compressed": 1041
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "uncompressed": 1243,
+        "compressed": 1195
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+        "uncompressed": 226,
+        "compressed": 144
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+        "uncompressed": 171,
+        "compressed": 166
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 202,
+        "compressed": 203
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 404,
+        "compressed": 409
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "uncompressed": 226,
+        "compressed": 229
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "uncompressed": 215,
+        "compressed": 217
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "uncompressed": 389,
+        "compressed": 394
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_black_16dp.png",
+        "uncompressed": 263,
+        "compressed": 268
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_black_36dp.png",
+        "uncompressed": 522,
+        "compressed": 527
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_black_48dp.png",
+        "uncompressed": 668,
+        "compressed": 673
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_half_black_16dp.png",
+        "uncompressed": 197,
+        "compressed": 202
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_half_black_36dp.png",
+        "uncompressed": 328,
+        "compressed": 333
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_half_black_48dp.png",
+        "uncompressed": 431,
+        "compressed": 436
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+        "uncompressed": 167,
+        "compressed": 106
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+        "uncompressed": 738,
+        "compressed": 679
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_popup_background_mtrl_mult.9.png",
+        "uncompressed": 1098,
+        "compressed": 1054
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+        "uncompressed": 201,
+        "compressed": 203
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "uncompressed": 196,
+        "compressed": 199
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "uncompressed": 272,
+        "compressed": 277
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+        "uncompressed": 205,
+        "compressed": 140
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+        "uncompressed": 196,
+        "compressed": 130
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 345,
+        "compressed": 283
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "uncompressed": 484,
+        "compressed": 419
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "uncompressed": 190,
+        "compressed": 129
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_dark.png",
+        "uncompressed": 278,
+        "compressed": 280
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_light.png",
+        "uncompressed": 278,
+        "compressed": 280
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_dark.png",
+        "uncompressed": 398,
+        "compressed": 403
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_light.png",
+        "uncompressed": 396,
+        "compressed": 401
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_dark.png",
+        "uncompressed": 263,
+        "compressed": 268
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_light.png",
+        "uncompressed": 262,
+        "compressed": 267
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+        "uncompressed": 186,
+        "compressed": 124
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+        "uncompressed": 192,
+        "compressed": 125
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+        "uncompressed": 178,
+        "compressed": 116
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+        "uncompressed": 178,
+        "compressed": 119
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/ai_war_foreground.png",
+        "uncompressed": 17743,
+        "compressed": 17627
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/ai_war_monochrome.png",
+        "uncompressed": 2378,
+        "compressed": 1852
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/common_full_open_on_phone.png",
+        "uncompressed": 681,
+        "compressed": 665
+      },
+      {
+        "path": "base/res/drawable-ldrtl-hdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 199,
+        "compressed": 200
+      },
+      {
+        "path": "base/res/drawable-ldrtl-hdpi-v17/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 400,
+        "compressed": 405
+      },
+      {
+        "path": "base/res/drawable-ldrtl-hdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 345,
+        "compressed": 285
+      },
+      {
+        "path": "base/res/drawable-ldrtl-mdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 127,
+        "compressed": 126
+      },
+      {
+        "path": "base/res/drawable-ldrtl-mdpi-v17/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 253,
+        "compressed": 258
+      },
+      {
+        "path": "base/res/drawable-ldrtl-mdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 318,
+        "compressed": 257
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 178,
+        "compressed": 179
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 494,
+        "compressed": 499
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xhdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 417,
+        "compressed": 359
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 260,
+        "compressed": 252
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 705,
+        "compressed": 710
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 525,
+        "compressed": 467
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxxhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 325,
+        "compressed": 301
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxxhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 905,
+        "compressed": 910
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 437,
+        "compressed": 361
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+        "uncompressed": 267,
+        "compressed": 160
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "uncompressed": 214,
+        "compressed": 219
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "uncompressed": 321,
+        "compressed": 326
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "uncompressed": 324,
+        "compressed": 329
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "uncompressed": 356,
+        "compressed": 361
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "uncompressed": 754,
+        "compressed": 679
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "uncompressed": 825,
+        "compressed": 752
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+        "uncompressed": 216,
+        "compressed": 132
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+        "uncompressed": 173,
+        "compressed": 173
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 133,
+        "compressed": 130
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 251,
+        "compressed": 256
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "uncompressed": 152,
+        "compressed": 152
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "uncompressed": 139,
+        "compressed": 138
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "uncompressed": 270,
+        "compressed": 275
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_black_16dp.png",
+        "uncompressed": 193,
+        "compressed": 192
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_black_36dp.png",
+        "uncompressed": 364,
+        "compressed": 369
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_black_48dp.png",
+        "uncompressed": 467,
+        "compressed": 472
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_half_black_16dp.png",
+        "uncompressed": 146,
+        "compressed": 143
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_half_black_36dp.png",
+        "uncompressed": 253,
+        "compressed": 256
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_half_black_48dp.png",
+        "uncompressed": 310,
+        "compressed": 315
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+        "uncompressed": 167,
+        "compressed": 106
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+        "uncompressed": 541,
+        "compressed": 472
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_popup_background_mtrl_mult.9.png",
+        "uncompressed": 776,
+        "compressed": 721
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+        "uncompressed": 159,
+        "compressed": 159
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "uncompressed": 145,
+        "compressed": 145
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "uncompressed": 197,
+        "compressed": 199
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+        "uncompressed": 203,
+        "compressed": 139
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+        "uncompressed": 194,
+        "compressed": 131
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 327,
+        "compressed": 260
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "uncompressed": 395,
+        "compressed": 324
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "uncompressed": 186,
+        "compressed": 122
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_dark.png",
+        "uncompressed": 203,
+        "compressed": 204
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_light.png",
+        "uncompressed": 203,
+        "compressed": 205
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_dark.png",
+        "uncompressed": 311,
+        "compressed": 316
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_light.png",
+        "uncompressed": 310,
+        "compressed": 315
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_dark.png",
+        "uncompressed": 187,
+        "compressed": 188
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_light.png",
+        "uncompressed": 186,
+        "compressed": 187
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+        "uncompressed": 181,
+        "compressed": 119
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+        "uncompressed": 178,
+        "compressed": 119
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+        "uncompressed": 178,
+        "compressed": 116
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+        "uncompressed": 178,
+        "compressed": 118
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/ai_war_foreground.png",
+        "uncompressed": 8579,
+        "compressed": 8544
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/ai_war_monochrome.png",
+        "uncompressed": 1638,
+        "compressed": 1634
+      },
+      {
+        "path": "base/res/drawable-v21/abc_btn_colored_material.xml",
+        "uncompressed": 3280,
+        "compressed": 745
+      },
+      {
+        "path": "base/res/drawable-v21/abc_dialog_material_background.xml",
+        "uncompressed": 776,
+        "compressed": 335
+      },
+      {
+        "path": "base/res/drawable-v21/abc_edit_text_material.xml",
+        "uncompressed": 2156,
+        "compressed": 636
+      },
+      {
+        "path": "base/res/drawable-v21/launch_background.xml",
+        "uncompressed": 235,
+        "compressed": 158
+      },
+      {
+        "path": "base/res/drawable-watch-v20/abc_dialog_material_background.xml",
+        "uncompressed": 290,
+        "compressed": 160
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+        "uncompressed": 280,
+        "compressed": 172
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "uncompressed": 281,
+        "compressed": 278
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "uncompressed": 432,
+        "compressed": 437
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "uncompressed": 651,
+        "compressed": 656
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "uncompressed": 785,
+        "compressed": 790
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "uncompressed": 1526,
+        "compressed": 1489
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "uncompressed": 1731,
+        "compressed": 1694
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+        "uncompressed": 229,
+        "compressed": 140
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+        "uncompressed": 228,
+        "compressed": 216
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 178,
+        "compressed": 177
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 492,
+        "compressed": 497
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "uncompressed": 243,
+        "compressed": 241
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "uncompressed": 183,
+        "compressed": 183
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "uncompressed": 480,
+        "compressed": 485
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_black_16dp.png",
+        "uncompressed": 333,
+        "compressed": 338
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_black_36dp.png",
+        "uncompressed": 652,
+        "compressed": 657
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_black_48dp.png",
+        "uncompressed": 887,
+        "compressed": 892
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_half_black_16dp.png",
+        "uncompressed": 235,
+        "compressed": 240
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_half_black_36dp.png",
+        "uncompressed": 421,
+        "compressed": 426
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_half_black_48dp.png",
+        "uncompressed": 548,
+        "compressed": 553
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+        "uncompressed": 167,
+        "compressed": 106
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+        "uncompressed": 966,
+        "compressed": 913
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_popup_background_mtrl_mult.9.png",
+        "uncompressed": 1544,
+        "compressed": 1513
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+        "uncompressed": 267,
+        "compressed": 272
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "uncompressed": 267,
+        "compressed": 272
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "uncompressed": 391,
+        "compressed": 396
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+        "uncompressed": 208,
+        "compressed": 142
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+        "uncompressed": 198,
+        "compressed": 131
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 448,
+        "compressed": 391
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "uncompressed": 618,
+        "compressed": 563
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "uncompressed": 194,
+        "compressed": 131
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_left_mtrl_dark.png",
+        "uncompressed": 336,
+        "compressed": 338
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_left_mtrl_light.png",
+        "uncompressed": 335,
+        "compressed": 340
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_middle_mtrl_dark.png",
+        "uncompressed": 583,
+        "compressed": 588
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_middle_mtrl_light.png",
+        "uncompressed": 585,
+        "compressed": 590
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_right_mtrl_dark.png",
+        "uncompressed": 319,
+        "compressed": 320
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_right_mtrl_light.png",
+        "uncompressed": 318,
+        "compressed": 320
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+        "uncompressed": 189,
+        "compressed": 128
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+        "uncompressed": 187,
+        "compressed": 129
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+        "uncompressed": 184,
+        "compressed": 122
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+        "uncompressed": 182,
+        "compressed": 122
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/ai_war_foreground.png",
+        "uncompressed": 29259,
+        "compressed": 29017
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/ai_war_monochrome.png",
+        "uncompressed": 2484,
+        "compressed": 2114
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/common_full_open_on_phone.png",
+        "uncompressed": 489,
+        "compressed": 371
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+        "uncompressed": 286,
+        "compressed": 172
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "uncompressed": 307,
+        "compressed": 285
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "uncompressed": 593,
+        "compressed": 598
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "uncompressed": 984,
+        "compressed": 989
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "uncompressed": 1208,
+        "compressed": 1213
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "uncompressed": 2463,
+        "compressed": 2425
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "uncompressed": 2834,
+        "compressed": 2795
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+        "uncompressed": 237,
+        "compressed": 149
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+        "uncompressed": 224,
+        "compressed": 202
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 263,
+        "compressed": 253
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 710,
+        "compressed": 715
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "uncompressed": 348,
+        "compressed": 339
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "uncompressed": 262,
+        "compressed": 264
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "uncompressed": 700,
+        "compressed": 705
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_black_16dp.png",
+        "uncompressed": 459,
+        "compressed": 464
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_black_36dp.png",
+        "uncompressed": 983,
+        "compressed": 988
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_black_48dp.png",
+        "uncompressed": 1291,
+        "compressed": 1296
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_half_black_16dp.png",
+        "uncompressed": 309,
+        "compressed": 314
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_half_black_36dp.png",
+        "uncompressed": 577,
+        "compressed": 573
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_half_black_48dp.png",
+        "uncompressed": 789,
+        "compressed": 794
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+        "uncompressed": 171,
+        "compressed": 110
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+        "uncompressed": 1779,
+        "compressed": 1742
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_popup_background_mtrl_mult.9.png",
+        "uncompressed": 2305,
+        "compressed": 2262
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+        "uncompressed": 322,
+        "compressed": 327
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "uncompressed": 403,
+        "compressed": 408
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "uncompressed": 595,
+        "compressed": 600
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+        "uncompressed": 210,
+        "compressed": 145
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+        "uncompressed": 207,
+        "compressed": 143
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 524,
+        "compressed": 463
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "uncompressed": 851,
+        "compressed": 805
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "uncompressed": 204,
+        "compressed": 143
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl_dark.png",
+        "uncompressed": 420,
+        "compressed": 385
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl_light.png",
+        "uncompressed": 420,
+        "compressed": 385
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl_dark.png",
+        "uncompressed": 752,
+        "compressed": 757
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl_light.png",
+        "uncompressed": 753,
+        "compressed": 758
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl_dark.png",
+        "uncompressed": 422,
+        "compressed": 385
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl_light.png",
+        "uncompressed": 422,
+        "compressed": 387
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+        "uncompressed": 199,
+        "compressed": 137
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+        "uncompressed": 200,
+        "compressed": 141
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+        "uncompressed": 187,
+        "compressed": 127
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+        "uncompressed": 186,
+        "compressed": 128
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/ai_war_foreground.png",
+        "uncompressed": 60022,
+        "compressed": 59460
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/ai_war_monochrome.png",
+        "uncompressed": 4088,
+        "compressed": 3419
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "uncompressed": 275,
+        "compressed": 237
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "uncompressed": 476,
+        "compressed": 421
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "uncompressed": 785,
+        "compressed": 790
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "uncompressed": 946,
+        "compressed": 951
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "uncompressed": 2505,
+        "compressed": 2470
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "uncompressed": 2816,
+        "compressed": 2783
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 327,
+        "compressed": 298
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 910,
+        "compressed": 915
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "uncompressed": 461,
+        "compressed": 430
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "uncompressed": 305,
+        "compressed": 303
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "uncompressed": 899,
+        "compressed": 904
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_black_16dp.png",
+        "uncompressed": 599,
+        "compressed": 604
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_black_36dp.png",
+        "uncompressed": 1269,
+        "compressed": 1274
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_black_48dp.png",
+        "uncompressed": 1680,
+        "compressed": 1685
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_half_black_16dp.png",
+        "uncompressed": 376,
+        "compressed": 381
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_half_black_36dp.png",
+        "uncompressed": 760,
+        "compressed": 765
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_half_black_48dp.png",
+        "uncompressed": 991,
+        "compressed": 972
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "uncompressed": 415,
+        "compressed": 420
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "uncompressed": 631,
+        "compressed": 636
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 430,
+        "compressed": 360
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "uncompressed": 813,
+        "compressed": 770
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "uncompressed": 202,
+        "compressed": 134
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_text_select_handle_left_mtrl_dark.png",
+        "uncompressed": 513,
+        "compressed": 480
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_text_select_handle_left_mtrl_light.png",
+        "uncompressed": 513,
+        "compressed": 481
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_text_select_handle_right_mtrl_dark.png",
+        "uncompressed": 513,
+        "compressed": 480
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_text_select_handle_right_mtrl_light.png",
+        "uncompressed": 513,
+        "compressed": 481
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/ai_war_foreground.png",
+        "uncompressed": 101501,
+        "compressed": 100360
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/ai_war_monochrome.png",
+        "uncompressed": 1317,
+        "compressed": 1229
+      },
+      {
+        "path": "base/res/drawable/abc_btn_borderless_material.xml",
+        "uncompressed": 736,
+        "compressed": 269
+      },
+      {
+        "path": "base/res/drawable/abc_btn_check_material.xml",
+        "uncompressed": 512,
+        "compressed": 220
+      },
+      {
+        "path": "base/res/drawable/abc_btn_check_material_anim.xml",
+        "uncompressed": 1561,
+        "compressed": 440
+      },
+      {
+        "path": "base/res/drawable/abc_btn_default_mtrl_shape.xml",
+        "uncompressed": 1830,
+        "compressed": 504
+      },
+      {
+        "path": "base/res/drawable/abc_btn_radio_material.xml",
+        "uncompressed": 512,
+        "compressed": 224
+      },
+      {
+        "path": "base/res/drawable/abc_btn_radio_material_anim.xml",
+        "uncompressed": 1405,
+        "compressed": 434
+      },
+      {
+        "path": "base/res/drawable/abc_cab_background_internal_bg.xml",
+        "uncompressed": 290,
+        "compressed": 160
+      },
+      {
+        "path": "base/res/drawable/abc_cab_background_top_material.xml",
+        "uncompressed": 211,
+        "compressed": 131
+      },
+      {
+        "path": "base/res/drawable/abc_ratingbar_indicator_material.xml",
+        "uncompressed": 1038,
+        "compressed": 397
+      },
+      {
+        "path": "base/res/drawable/abc_ratingbar_material.xml",
+        "uncompressed": 1038,
+        "compressed": 397
+      },
+      {
+        "path": "base/res/drawable/abc_ratingbar_small_material.xml",
+        "uncompressed": 1038,
+        "compressed": 396
+      },
+      {
+        "path": "base/res/drawable/abc_seekbar_thumb_material.xml",
+        "uncompressed": 1639,
+        "compressed": 426
+      },
+      {
+        "path": "base/res/drawable/abc_seekbar_tick_mark_material.xml",
+        "uncompressed": 616,
+        "compressed": 262
+      },
+      {
+        "path": "base/res/drawable/abc_seekbar_track_material.xml",
+        "uncompressed": 1735,
+        "compressed": 546
+      },
+      {
+        "path": "base/res/drawable/abc_spinner_textfield_background_material.xml",
+        "uncompressed": 1655,
+        "compressed": 504
+      },
+      {
+        "path": "base/res/drawable/abc_switch_thumb_material.xml",
+        "uncompressed": 524,
+        "compressed": 227
+      },
+      {
+        "path": "base/res/drawable/abc_tab_indicator_material.xml",
+        "uncompressed": 488,
+        "compressed": 250
+      },
+      {
+        "path": "base/res/drawable/abc_text_cursor_material.xml",
+        "uncompressed": 457,
+        "compressed": 224
+      },
+      {
+        "path": "base/res/drawable/abc_textfield_search_material.xml",
+        "uncompressed": 1290,
+        "compressed": 335
+      },
+      {
+        "path": "base/res/drawable/abc_vector_test.xml",
+        "uncompressed": 666,
+        "compressed": 300
+      },
+      {
+        "path": "base/res/drawable/admob_close_button_black_circle_white_cross.xml",
+        "uncompressed": 1237,
+        "compressed": 447
+      },
+      {
+        "path": "base/res/drawable/admob_close_button_white_circle_black_cross.xml",
+        "uncompressed": 1242,
+        "compressed": 457
+      },
+      {
+        "path": "base/res/drawable/admob_close_button_white_cross.xml",
+        "uncompressed": 754,
+        "compressed": 326
+      },
+      {
+        "path": "base/res/drawable/btn_checkbox_checked_mtrl.xml",
+        "uncompressed": 3232,
+        "compressed": 823
+      },
+      {
+        "path": "base/res/drawable/btn_checkbox_checked_to_unchecked_mtrl_animation.xml",
+        "uncompressed": 1099,
+        "compressed": 354
+      },
+      {
+        "path": "base/res/drawable/btn_checkbox_unchecked_mtrl.xml",
+        "uncompressed": 3202,
+        "compressed": 808
+      },
+      {
+        "path": "base/res/drawable/btn_checkbox_unchecked_to_checked_mtrl_animation.xml",
+        "uncompressed": 1088,
+        "compressed": 330
+      },
+      {
+        "path": "base/res/drawable/btn_radio_off_mtrl.xml",
+        "uncompressed": 2020,
+        "compressed": 646
+      },
+      {
+        "path": "base/res/drawable/btn_radio_off_to_on_mtrl_animation.xml",
+        "uncompressed": 1031,
+        "compressed": 347
+      },
+      {
+        "path": "base/res/drawable/btn_radio_on_mtrl.xml",
+        "uncompressed": 1872,
+        "compressed": 614
+      },
+      {
+        "path": "base/res/drawable/btn_radio_on_to_off_mtrl_animation.xml",
+        "uncompressed": 1035,
+        "compressed": 347
+      },
+      {
+        "path": "base/res/drawable/gnt_outline_shape.xml",
+        "uncompressed": 489,
+        "compressed": 239
+      },
+      {
+        "path": "base/res/drawable/gnt_rounded_corners_shape.xml",
+        "uncompressed": 1058,
+        "compressed": 377
+      },
+      {
+        "path": "base/res/drawable/ic_launcher_background.xml",
+        "uncompressed": 586,
+        "compressed": 258
+      },
+      {
+        "path": "base/res/drawable/ic_launcher_foreground.xml",
+        "uncompressed": 283,
+        "compressed": 161
+      },
+      {
+        "path": "base/res/drawable/ic_launcher_monochrome.xml",
+        "uncompressed": 283,
+        "compressed": 161
+      },
+      {
+        "path": "base/res/drawable/logo_play_prism_24dp.xml",
+        "uncompressed": 1354,
+        "compressed": 532
+      },
+      {
+        "path": "base/res/drawable/offline_dialog_background.xml",
+        "uncompressed": 270,
+        "compressed": 164
+      },
+      {
+        "path": "base/res/drawable/offline_dialog_default_icon_42dp.xml",
+        "uncompressed": 1390,
+        "compressed": 545
+      },
+      {
+        "path": "base/res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_0.xml",
+        "uncompressed": 180,
+        "compressed": 113
+      },
+      {
+        "path": "base/res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_1.xml",
+        "uncompressed": 193,
+        "compressed": 119
+      },
+      {
+        "path": "base/res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml",
+        "uncompressed": 180,
+        "compressed": 113
+      },
+      {
+        "path": "base/res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml",
+        "uncompressed": 193,
+        "compressed": 119
+      },
+      {
+        "path": "base/res/interpolator/btn_radio_to_off_mtrl_animation_interpolator_0.xml",
+        "uncompressed": 186,
+        "compressed": 118
+      },
+      {
+        "path": "base/res/interpolator/btn_radio_to_on_mtrl_animation_interpolator_0.xml",
+        "uncompressed": 186,
+        "compressed": 118
+      },
+      {
+        "path": "base/res/interpolator/fast_out_slow_in.xml",
+        "uncompressed": 404,
+        "compressed": 163
+      },
+      {
+        "path": "base/res/layout/abc_search_dropdown_item_icons_2line.xml",
+        "uncompressed": 5031,
+        "compressed": 1106
+      },
+      {
+        "path": "base/res/layout/abc_search_view.xml",
+        "uncompressed": 9654,
+        "compressed": 1992
+      },
+      {
+        "path": "base/res/layout/abc_tooltip.xml",
+        "uncompressed": 2379,
+        "compressed": 667
+      },
+      {
+        "path": "base/res/layout/admob_empty_layout.xml",
+        "uncompressed": 546,
+        "compressed": 247
+      },
+      {
+        "path": "base/res/layout/gnt_medium_template_view.xml",
+        "uncompressed": 19652,
+        "compressed": 3129
+      },
+      {
+        "path": "base/res/layout/gnt_small_template_view.xml",
+        "uncompressed": 16185,
+        "compressed": 2601
+      },
+      {
+        "path": "base/res/layout/hsdp_service_prism_with_loading_indicator.xml",
+        "uncompressed": 2128,
+        "compressed": 703
+      },
+      {
+        "path": "base/res/layout/hsdp_shim_activity.xml",
+        "uncompressed": 374,
+        "compressed": 184
+      },
+      {
+        "path": "base/res/layout/medium_template_view_layout.xml",
+        "uncompressed": 639,
+        "compressed": 300
+      },
+      {
+        "path": "base/res/layout/offline_ads_dialog.xml",
+        "uncompressed": 3768,
+        "compressed": 970
+      },
+      {
+        "path": "base/res/layout/preference.xml",
+        "uncompressed": 5123,
+        "compressed": 1251
+      },
+      {
+        "path": "base/res/layout/sdk_loading_panel.xml",
+        "uncompressed": 2010,
+        "compressed": 763
+      },
+      {
+        "path": "base/res/layout/small_template_view_layout.xml",
+        "uncompressed": 635,
+        "compressed": 299
+      },
+      {
+        "path": "base/res/mipmap-anydpi-v21/ic_launcher_round.xml",
+        "uncompressed": 144,
+        "compressed": 117
+      },
+      {
+        "path": "base/res/mipmap-anydpi-v26/ic_launcher.xml",
+        "uncompressed": 592,
+        "compressed": 215
+      },
+      {
+        "path": "base/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+        "uncompressed": 592,
+        "compressed": 215
+      },
+      {
+        "path": "base/res/mipmap-hdpi-v4/ic_launcher.png",
+        "uncompressed": 9846,
+        "compressed": 9851
+      },
+      {
+        "path": "base/res/mipmap-mdpi-v4/ic_launcher.png",
+        "uncompressed": 4886,
+        "compressed": 4891
+      },
+      {
+        "path": "base/res/mipmap-xhdpi-v4/ic_launcher.png",
+        "uncompressed": 16351,
+        "compressed": 16356
+      },
+      {
+        "path": "base/res/mipmap-xxhdpi-v4/ic_launcher.png",
+        "uncompressed": 33586,
+        "compressed": 33601
+      },
+      {
+        "path": "base/res/mipmap-xxxhdpi-v4/ic_launcher.png",
+        "uncompressed": 56021,
+        "compressed": 56034
+      },
+      {
+        "path": "base/res/xml/backup_rules.xml",
+        "uncompressed": 496,
+        "compressed": 204
+      },
+      {
+        "path": "base/res/xml/data_extraction_rules.xml",
+        "uncompressed": 1019,
+        "compressed": 284
+      },
+      {
+        "path": "base/resources.pb",
+        "uncompressed": 443248,
+        "compressed": 144024
+      },
+      {
+        "path": "base/root/DebugProbesKt.bin",
+        "uncompressed": 1728,
+        "compressed": 777
+      },
+      {
+        "path": "base/root/META-INF/androidx.activity_activity-ktx.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.activity_activity.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.annotation_annotation-experimental.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.appcompat_appcompat-resources.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.appcompat_appcompat.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.arch.core_core-runtime.version",
+        "uncompressed": 67,
+        "compressed": 61
+      },
+      {
+        "path": "base/root/META-INF/androidx.asynclayoutinflater_asynclayoutinflater.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.biometric_biometric.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.browser_browser.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.constraintlayout_constraintlayout.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.coordinatorlayout_coordinatorlayout.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.core_core-ktx.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.core_core-viewtree.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.core_core.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.credentials_credentials-play-services-auth.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.credentials_credentials.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.cursoradapter_cursoradapter.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.customview_customview.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.datastore_datastore-core.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.datastore_datastore-preferences-core.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.datastore_datastore-preferences.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.datastore_datastore.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.documentfile_documentfile.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.drawerlayout_drawerlayout.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.exifinterface_exifinterface.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.fragment_fragment-ktx.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.fragment_fragment.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.interpolator_interpolator.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.legacy_legacy-support-core-ui.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.legacy_legacy-support-core-utils.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-livedata-core-ktx.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-livedata-core.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-livedata.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-process.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-runtime-ktx.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-runtime.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-service.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-viewmodel-ktx.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-viewmodel.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.loader_loader.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.localbroadcastmanager_localbroadcastmanager.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.preference_preference.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.print_print.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.privacysandbox.ads_ads-adservices-java.version",
+        "uncompressed": 13,
+        "compressed": 15
+      },
+      {
+        "path": "base/root/META-INF/androidx.privacysandbox.ads_ads-adservices.version",
+        "uncompressed": 13,
+        "compressed": 15
+      },
+      {
+        "path": "base/root/META-INF/androidx.profileinstaller_profileinstaller.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.recyclerview_recyclerview.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.room_room-runtime.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.savedstate_savedstate-ktx.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.savedstate_savedstate.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.slidingpanelayout_slidingpanelayout.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.sqlite_sqlite-framework.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.sqlite_sqlite.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.startup_startup-runtime.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.swiperefreshlayout_swiperefreshlayout.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.tracing_tracing.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.transition_transition.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.vectordrawable_vectordrawable-animated.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.vectordrawable_vectordrawable.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.versionedparcelable_versionedparcelable.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.viewpager_viewpager.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.webkit_webkit.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.window.extensions.core_core.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.window_window-java.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.window_window.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.work_work-runtime.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx/annotation/annotation/LICENSE.txt",
+        "uncompressed": 10175,
+        "compressed": 3563
+      },
+      {
+        "path": "base/root/META-INF/androidx/constraintlayout/constraintlayout-core/LICENSE.txt",
+        "uncompressed": 10175,
+        "compressed": 3563
+      },
+      {
+        "path": "base/root/META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt",
+        "uncompressed": 10175,
+        "compressed": 3563
+      },
+      {
+        "path": "base/root/META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt",
+        "uncompressed": 10175,
+        "compressed": 3563
+      },
+      {
+        "path": "base/root/META-INF/com/android/build/gradle/app-metadata.properties",
+        "uncompressed": 56,
+        "compressed": 51
+      },
+      {
+        "path": "base/root/META-INF/kotlinx_coroutines_android.version",
+        "uncompressed": 5,
+        "compressed": 7
+      },
+      {
+        "path": "base/root/META-INF/kotlinx_coroutines_core.version",
+        "uncompressed": 5,
+        "compressed": 7
+      },
+      {
+        "path": "base/root/META-INF/services/h8.a",
+        "uncompressed": 5,
+        "compressed": 7
+      },
+      {
+        "path": "base/root/META-INF/services/h8.b",
+        "uncompressed": 5,
+        "compressed": 7
+      },
+      {
+        "path": "base/root/META-INF/version-control-info.textproto",
+        "uncompressed": 46,
+        "compressed": 48
+      },
+      {
+        "path": "base/root/billing.properties",
+        "uncompressed": 50,
+        "compressed": 37
+      },
+      {
+        "path": "base/root/firebase-encoders-json.properties",
+        "uncompressed": 82,
+        "compressed": 53
+      },
+      {
+        "path": "base/root/firebase-encoders-proto.properties",
+        "uncompressed": 84,
+        "compressed": 54
+      },
+      {
+        "path": "base/root/firebase-encoders.properties",
+        "uncompressed": 72,
+        "compressed": 48
+      },
+      {
+        "path": "base/root/googleid.properties",
+        "uncompressed": 52,
+        "compressed": 38
+      },
+      {
+        "path": "base/root/hsdp.properties",
+        "uncompressed": 44,
+        "compressed": 34
+      },
+      {
+        "path": "base/root/kotlin-tooling-metadata.json",
+        "uncompressed": 626,
+        "compressed": 282
+      },
+      {
+        "path": "base/root/kotlin/annotation/annotation.kotlin_builtins",
+        "uncompressed": 1022,
+        "compressed": 542
+      },
+      {
+        "path": "base/root/kotlin/collections/collections.kotlin_builtins",
+        "uncompressed": 8625,
+        "compressed": 1890
+      },
+      {
+        "path": "base/root/kotlin/concurrent/atomics/atomics.kotlin_builtins",
+        "uncompressed": 2882,
+        "compressed": 1111
+      },
+      {
+        "path": "base/root/kotlin/coroutines/coroutines.kotlin_builtins",
+        "uncompressed": 139,
+        "compressed": 118
+      },
+      {
+        "path": "base/root/kotlin/internal/internal.kotlin_builtins",
+        "uncompressed": 596,
+        "compressed": 359
+      },
+      {
+        "path": "base/root/kotlin/kotlin.kotlin_builtins",
+        "uncompressed": 30920,
+        "compressed": 5503
+      },
+      {
+        "path": "base/root/kotlin/ranges/ranges.kotlin_builtins",
+        "uncompressed": 4353,
+        "compressed": 1380
+      },
+      {
+        "path": "base/root/kotlin/reflect/reflect.kotlin_builtins",
+        "uncompressed": 4859,
+        "compressed": 1447
+      },
+      {
+        "path": "base/root/play-services-ads-api.properties",
+        "uncompressed": 80,
+        "compressed": 51
+      },
+      {
+        "path": "base/root/play-services-ads-identifier.properties",
+        "uncompressed": 94,
+        "compressed": 59
+      },
+      {
+        "path": "base/root/play-services-ads.properties",
+        "uncompressed": 72,
+        "compressed": 49
+      },
+      {
+        "path": "base/root/play-services-appset.properties",
+        "uncompressed": 78,
+        "compressed": 52
+      },
+      {
+        "path": "base/root/play-services-auth-api-phone.properties",
+        "uncompressed": 94,
+        "compressed": 60
+      },
+      {
+        "path": "base/root/play-services-auth-base.properties",
+        "uncompressed": 86,
+        "compressed": 56
+      },
+      {
+        "path": "base/root/play-services-auth-blockstore.properties",
+        "uncompressed": 96,
+        "compressed": 61
+      },
+      {
+        "path": "base/root/play-services-auth.properties",
+        "uncompressed": 74,
+        "compressed": 48
+      },
+      {
+        "path": "base/root/play-services-base.properties",
+        "uncompressed": 74,
+        "compressed": 50
+      },
+      {
+        "path": "base/root/play-services-basement.properties",
+        "uncompressed": 82,
+        "compressed": 53
+      },
+      {
+        "path": "base/root/play-services-fido.properties",
+        "uncompressed": 74,
+        "compressed": 50
+      },
+      {
+        "path": "base/root/play-services-identity-credentials.properties",
+        "uncompressed": 122,
+        "compressed": 70
+      },
+      {
+        "path": "base/root/play-services-location.properties",
+        "uncompressed": 82,
+        "compressed": 53
+      },
+      {
+        "path": "base/root/play-services-measurement-base.properties",
+        "uncompressed": 98,
+        "compressed": 61
+      },
+      {
+        "path": "base/root/play-services-measurement-sdk-api.properties",
+        "uncompressed": 104,
+        "compressed": 64
+      },
+      {
+        "path": "base/root/play-services-places-placereport.properties",
+        "uncompressed": 102,
+        "compressed": 56
+      },
+      {
+        "path": "base/root/play-services-tasks.properties",
+        "uncompressed": 76,
+        "compressed": 51
+      },
+      {
+        "path": "base/root/transport-api.properties",
+        "uncompressed": 62,
+        "compressed": 44
+      },
+      {
+        "path": "base/root/transport-backend-cct.properties",
+        "uncompressed": 78,
+        "compressed": 52
+      },
+      {
+        "path": "base/root/transport-runtime.properties",
+        "uncompressed": 70,
+        "compressed": 48
+      },
+      {
+        "path": "base/root/user-messaging-platform.properties",
+        "uncompressed": 82,
+        "compressed": 54
+      },
+      {
+        "path": "META-INF/TOKENFRO.SF",
+        "uncompressed": 62635,
+        "compressed": 22984
+      },
+      {
+        "path": "META-INF/TOKENFRO.RSA",
+        "uncompressed": 1352,
+        "compressed": 1091
+      },
+      {
+        "path": "META-INF/MANIFEST.MF",
+        "uncompressed": 62586,
+        "compressed": 20926
+      }
+    ],
+    "download_estimate_bytes": 17026872
+  },
+  "after": {
+    "path": "/Users/toris/projects/aiArena/release-artifacts/monetization-preview-1.3.1-run-35599552922/app-release.aab",
+    "aab_bytes": 60330556,
+    "sha256": "870ff37fc414c6712a8eab610881bad0412603196b98c16f91a9fa3d1d0f2487",
+    "split_apk_bytes": 25315721,
+    "split_content_uncompressed_bytes": 25534619,
+    "zip_entries": [
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libapp.so.sym",
+        "uncompressed": 7867728,
+        "compressed": 3003234
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libdartjni.so.sym",
+        "uncompressed": 152216,
+        "compressed": 30975
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/arm64-v8a/libflutter.so.sym",
+        "uncompressed": 18514696,
+        "compressed": 6718270
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libapp.so.sym",
+        "uncompressed": 8453176,
+        "compressed": 3311814
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libdartjni.so.sym",
+        "uncompressed": 104156,
+        "compressed": 30382
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/armeabi-v7a/libflutter.so.sym",
+        "uncompressed": 13631984,
+        "compressed": 5786724
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libapp.so.sym",
+        "uncompressed": 7998680,
+        "compressed": 3051493
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libdartjni.so.sym",
+        "uncompressed": 126280,
+        "compressed": 29912
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.debugsymbols/x86_64/libflutter.so.sym",
+        "uncompressed": 17597312,
+        "compressed": 6530169
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.gradle/app-metadata.properties",
+        "uncompressed": 56,
+        "compressed": 51
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.libraries/dependencies.pb",
+        "uncompressed": 15234,
+        "compressed": 8651
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.obfuscation/proguard.map",
+        "uncompressed": 45712728,
+        "compressed": 3448708
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.profiles/baseline.prof",
+        "uncompressed": 1244,
+        "compressed": 1249
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools.build.profiles/baseline.profm",
+        "uncompressed": 250,
+        "compressed": 255
+      },
+      {
+        "path": "BUNDLE-METADATA/com.android.tools/r8.json",
+        "uncompressed": 1430,
+        "compressed": 550
+      },
+      {
+        "path": "BundleConfig.pb",
+        "uncompressed": 628,
+        "compressed": 271
+      },
+      {
+        "path": "base/assets.pb",
+        "uncompressed": 277,
+        "compressed": 119
+      },
+      {
+        "path": "base/assets/flutter_assets/AssetManifest.bin",
+        "uncompressed": 650,
+        "compressed": 191
+      },
+      {
+        "path": "base/assets/flutter_assets/FontManifest.json",
+        "uncompressed": 208,
+        "compressed": 111
+      },
+      {
+        "path": "base/assets/flutter_assets/NOTICES.Z",
+        "uncompressed": 108941,
+        "compressed": 107361
+      },
+      {
+        "path": "base/assets/flutter_assets/NativeAssetsManifest.json",
+        "uncompressed": 45,
+        "compressed": 47
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/audio/dash.wav",
+        "uncompressed": 12426,
+        "compressed": 8884
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/audio/impact.wav",
+        "uncompressed": 8016,
+        "compressed": 6158
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/audio/relay.wav",
+        "uncompressed": 24774,
+        "compressed": 17676
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/blender/tokenfront_keyart.webp",
+        "uncompressed": 76856,
+        "compressed": 76828
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/images/splah_image.webp",
+        "uncompressed": 193226,
+        "compressed": 193238
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/images/tokenfront_token_atlas.json",
+        "uncompressed": 456,
+        "compressed": 153
+      },
+      {
+        "path": "base/assets/flutter_assets/assets/images/tokenfront_token_atlas.png",
+        "uncompressed": 10423,
+        "compressed": 10381
+      },
+      {
+        "path": "base/assets/flutter_assets/fonts/MaterialIcons-Regular.otf",
+        "uncompressed": 2696,
+        "compressed": 1726
+      },
+      {
+        "path": "base/assets/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
+        "uncompressed": 257628,
+        "compressed": 115944
+      },
+      {
+        "path": "base/assets/flutter_assets/shaders/ink_sparkle.frag",
+        "uncompressed": 21856,
+        "compressed": 5275
+      },
+      {
+        "path": "base/assets/flutter_assets/shaders/stretch_effect.frag",
+        "uncompressed": 17624,
+        "compressed": 3499
+      },
+      {
+        "path": "base/dex/classes.dex",
+        "uncompressed": 5667044,
+        "compressed": 2686023
+      },
+      {
+        "path": "base/lib/arm64-v8a/libapp.so",
+        "uncompressed": 6882192,
+        "compressed": 2756201
+      },
+      {
+        "path": "base/lib/arm64-v8a/libdartjni.so",
+        "uncompressed": 124592,
+        "compressed": 23705
+      },
+      {
+        "path": "base/lib/arm64-v8a/libdatastore_shared_counter.so",
+        "uncompressed": 7112,
+        "compressed": 2630
+      },
+      {
+        "path": "base/lib/arm64-v8a/libflutter.so",
+        "uncompressed": 11581856,
+        "compressed": 5409726
+      },
+      {
+        "path": "base/lib/armeabi-v7a/libapp.so",
+        "uncompressed": 7619148,
+        "compressed": 3067231
+      },
+      {
+        "path": "base/lib/armeabi-v7a/libdartjni.so",
+        "uncompressed": 76660,
+        "compressed": 21902
+      },
+      {
+        "path": "base/lib/armeabi-v7a/libdatastore_shared_counter.so",
+        "uncompressed": 4416,
+        "compressed": 2033
+      },
+      {
+        "path": "base/lib/armeabi-v7a/libflutter.so",
+        "uncompressed": 8453804,
+        "compressed": 4675116
+      },
+      {
+        "path": "base/lib/x86_64/libapp.so",
+        "uncompressed": 7013264,
+        "compressed": 2801136
+      },
+      {
+        "path": "base/lib/x86_64/libdartjni.so",
+        "uncompressed": 108464,
+        "compressed": 25284
+      },
+      {
+        "path": "base/lib/x86_64/libdatastore_shared_counter.so",
+        "uncompressed": 6224,
+        "compressed": 2320
+      },
+      {
+        "path": "base/lib/x86_64/libflutter.so",
+        "uncompressed": 12859464,
+        "compressed": 5553062
+      },
+      {
+        "path": "base/manifest/AndroidManifest.xml",
+        "uncompressed": 29470,
+        "compressed": 6220
+      },
+      {
+        "path": "base/native.pb",
+        "uncompressed": 68,
+        "compressed": 55
+      },
+      {
+        "path": "base/res/anim-v21/fragment_fast_out_extra_slow_in.xml",
+        "uncompressed": 230,
+        "compressed": 144
+      },
+      {
+        "path": "base/res/anim/abc_tooltip_enter.xml",
+        "uncompressed": 536,
+        "compressed": 248
+      },
+      {
+        "path": "base/res/anim/abc_tooltip_exit.xml",
+        "uncompressed": 536,
+        "compressed": 249
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_checked_box_inner_merged_animation.xml",
+        "uncompressed": 2923,
+        "compressed": 730
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_checked_box_outer_merged_animation.xml",
+        "uncompressed": 5501,
+        "compressed": 889
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_checked_icon_null_animation.xml",
+        "uncompressed": 2495,
+        "compressed": 456
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_unchecked_box_inner_merged_animation.xml",
+        "uncompressed": 4686,
+        "compressed": 799
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_unchecked_check_path_merged_animation.xml",
+        "uncompressed": 3312,
+        "compressed": 821
+      },
+      {
+        "path": "base/res/anim/btn_checkbox_to_unchecked_icon_null_animation.xml",
+        "uncompressed": 2479,
+        "compressed": 455
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_off_mtrl_dot_group_animation.xml",
+        "uncompressed": 3659,
+        "compressed": 534
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_off_mtrl_ring_outer_animation.xml",
+        "uncompressed": 3899,
+        "compressed": 597
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_off_mtrl_ring_outer_path_animation.xml",
+        "uncompressed": 1884,
+        "compressed": 446
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_on_mtrl_dot_group_animation.xml",
+        "uncompressed": 3659,
+        "compressed": 531
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_on_mtrl_ring_outer_animation.xml",
+        "uncompressed": 3659,
+        "compressed": 541
+      },
+      {
+        "path": "base/res/anim/btn_radio_to_on_mtrl_ring_outer_path_animation.xml",
+        "uncompressed": 1942,
+        "compressed": 506
+      },
+      {
+        "path": "base/res/animator/fragment_close_enter.xml",
+        "uncompressed": 2133,
+        "compressed": 488
+      },
+      {
+        "path": "base/res/animator/fragment_close_exit.xml",
+        "uncompressed": 2133,
+        "compressed": 486
+      },
+      {
+        "path": "base/res/animator/fragment_fade_enter.xml",
+        "uncompressed": 543,
+        "compressed": 248
+      },
+      {
+        "path": "base/res/animator/fragment_fade_exit.xml",
+        "uncompressed": 543,
+        "compressed": 247
+      },
+      {
+        "path": "base/res/animator/fragment_open_enter.xml",
+        "uncompressed": 2135,
+        "compressed": 486
+      },
+      {
+        "path": "base/res/animator/fragment_open_exit.xml",
+        "uncompressed": 2135,
+        "compressed": 483
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_btn_checkable.xml",
+        "uncompressed": 814,
+        "compressed": 322
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_default.xml",
+        "uncompressed": 1753,
+        "compressed": 437
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_edittext.xml",
+        "uncompressed": 898,
+        "compressed": 326
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_seek_thumb.xml",
+        "uncompressed": 601,
+        "compressed": 256
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_spinner.xml",
+        "uncompressed": 898,
+        "compressed": 326
+      },
+      {
+        "path": "base/res/color-v23/abc_tint_switch_track.xml",
+        "uncompressed": 935,
+        "compressed": 330
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+        "uncompressed": 272,
+        "compressed": 163
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "uncompressed": 227,
+        "compressed": 232
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "uncompressed": 404,
+        "compressed": 409
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "uncompressed": 464,
+        "compressed": 469
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "uncompressed": 563,
+        "compressed": 568
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "uncompressed": 1096,
+        "compressed": 1041
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "uncompressed": 1243,
+        "compressed": 1195
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+        "uncompressed": 226,
+        "compressed": 144
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+        "uncompressed": 171,
+        "compressed": 166
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 202,
+        "compressed": 203
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 404,
+        "compressed": 409
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "uncompressed": 226,
+        "compressed": 229
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "uncompressed": 215,
+        "compressed": 217
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "uncompressed": 389,
+        "compressed": 394
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_black_16dp.png",
+        "uncompressed": 263,
+        "compressed": 268
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_black_36dp.png",
+        "uncompressed": 522,
+        "compressed": 527
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_black_48dp.png",
+        "uncompressed": 668,
+        "compressed": 673
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_half_black_16dp.png",
+        "uncompressed": 197,
+        "compressed": 202
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_half_black_36dp.png",
+        "uncompressed": 328,
+        "compressed": 333
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_ic_star_half_black_48dp.png",
+        "uncompressed": 431,
+        "compressed": 436
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+        "uncompressed": 167,
+        "compressed": 106
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+        "uncompressed": 738,
+        "compressed": 679
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_popup_background_mtrl_mult.9.png",
+        "uncompressed": 1098,
+        "compressed": 1054
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+        "uncompressed": 201,
+        "compressed": 203
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "uncompressed": 196,
+        "compressed": 199
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "uncompressed": 272,
+        "compressed": 277
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+        "uncompressed": 205,
+        "compressed": 140
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+        "uncompressed": 196,
+        "compressed": 130
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 345,
+        "compressed": 283
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "uncompressed": 484,
+        "compressed": 419
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "uncompressed": 190,
+        "compressed": 129
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_dark.png",
+        "uncompressed": 278,
+        "compressed": 280
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_light.png",
+        "uncompressed": 278,
+        "compressed": 280
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_dark.png",
+        "uncompressed": 398,
+        "compressed": 403
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_light.png",
+        "uncompressed": 396,
+        "compressed": 401
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_dark.png",
+        "uncompressed": 263,
+        "compressed": 268
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_light.png",
+        "uncompressed": 262,
+        "compressed": 267
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+        "uncompressed": 186,
+        "compressed": 124
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+        "uncompressed": 192,
+        "compressed": 125
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+        "uncompressed": 178,
+        "compressed": 116
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+        "uncompressed": 178,
+        "compressed": 119
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/ai_war_foreground.png",
+        "uncompressed": 17743,
+        "compressed": 17627
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/ai_war_monochrome.png",
+        "uncompressed": 2378,
+        "compressed": 1852
+      },
+      {
+        "path": "base/res/drawable-hdpi-v4/common_full_open_on_phone.png",
+        "uncompressed": 681,
+        "compressed": 665
+      },
+      {
+        "path": "base/res/drawable-ldrtl-hdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 199,
+        "compressed": 200
+      },
+      {
+        "path": "base/res/drawable-ldrtl-hdpi-v17/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 400,
+        "compressed": 405
+      },
+      {
+        "path": "base/res/drawable-ldrtl-hdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 345,
+        "compressed": 285
+      },
+      {
+        "path": "base/res/drawable-ldrtl-mdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 127,
+        "compressed": 126
+      },
+      {
+        "path": "base/res/drawable-ldrtl-mdpi-v17/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 253,
+        "compressed": 258
+      },
+      {
+        "path": "base/res/drawable-ldrtl-mdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 318,
+        "compressed": 257
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 178,
+        "compressed": 179
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 494,
+        "compressed": 499
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xhdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 417,
+        "compressed": 359
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 260,
+        "compressed": 252
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 705,
+        "compressed": 710
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 525,
+        "compressed": 467
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxxhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 325,
+        "compressed": 301
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxxhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 905,
+        "compressed": 910
+      },
+      {
+        "path": "base/res/drawable-ldrtl-xxxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 437,
+        "compressed": 361
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+        "uncompressed": 267,
+        "compressed": 160
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "uncompressed": 214,
+        "compressed": 219
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "uncompressed": 321,
+        "compressed": 326
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "uncompressed": 324,
+        "compressed": 329
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "uncompressed": 356,
+        "compressed": 361
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "uncompressed": 754,
+        "compressed": 679
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "uncompressed": 825,
+        "compressed": 752
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+        "uncompressed": 216,
+        "compressed": 132
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+        "uncompressed": 173,
+        "compressed": 173
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 133,
+        "compressed": 130
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 251,
+        "compressed": 256
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "uncompressed": 152,
+        "compressed": 152
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "uncompressed": 139,
+        "compressed": 138
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "uncompressed": 270,
+        "compressed": 275
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_black_16dp.png",
+        "uncompressed": 193,
+        "compressed": 192
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_black_36dp.png",
+        "uncompressed": 364,
+        "compressed": 369
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_black_48dp.png",
+        "uncompressed": 467,
+        "compressed": 472
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_half_black_16dp.png",
+        "uncompressed": 146,
+        "compressed": 143
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_half_black_36dp.png",
+        "uncompressed": 253,
+        "compressed": 256
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_ic_star_half_black_48dp.png",
+        "uncompressed": 310,
+        "compressed": 315
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+        "uncompressed": 167,
+        "compressed": 106
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+        "uncompressed": 541,
+        "compressed": 472
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_popup_background_mtrl_mult.9.png",
+        "uncompressed": 776,
+        "compressed": 721
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+        "uncompressed": 159,
+        "compressed": 159
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "uncompressed": 145,
+        "compressed": 145
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "uncompressed": 197,
+        "compressed": 199
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+        "uncompressed": 203,
+        "compressed": 139
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+        "uncompressed": 194,
+        "compressed": 131
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 327,
+        "compressed": 260
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "uncompressed": 395,
+        "compressed": 324
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "uncompressed": 186,
+        "compressed": 122
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_dark.png",
+        "uncompressed": 203,
+        "compressed": 204
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_light.png",
+        "uncompressed": 203,
+        "compressed": 205
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_dark.png",
+        "uncompressed": 311,
+        "compressed": 316
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_light.png",
+        "uncompressed": 310,
+        "compressed": 315
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_dark.png",
+        "uncompressed": 187,
+        "compressed": 188
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_light.png",
+        "uncompressed": 186,
+        "compressed": 187
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+        "uncompressed": 181,
+        "compressed": 119
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+        "uncompressed": 178,
+        "compressed": 119
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+        "uncompressed": 178,
+        "compressed": 116
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+        "uncompressed": 178,
+        "compressed": 118
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/ai_war_foreground.png",
+        "uncompressed": 8579,
+        "compressed": 8544
+      },
+      {
+        "path": "base/res/drawable-mdpi-v4/ai_war_monochrome.png",
+        "uncompressed": 1638,
+        "compressed": 1634
+      },
+      {
+        "path": "base/res/drawable-v21/abc_btn_colored_material.xml",
+        "uncompressed": 3280,
+        "compressed": 745
+      },
+      {
+        "path": "base/res/drawable-v21/abc_dialog_material_background.xml",
+        "uncompressed": 776,
+        "compressed": 335
+      },
+      {
+        "path": "base/res/drawable-v21/abc_edit_text_material.xml",
+        "uncompressed": 2156,
+        "compressed": 636
+      },
+      {
+        "path": "base/res/drawable-v21/launch_background.xml",
+        "uncompressed": 235,
+        "compressed": 158
+      },
+      {
+        "path": "base/res/drawable-watch-v20/abc_dialog_material_background.xml",
+        "uncompressed": 290,
+        "compressed": 160
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+        "uncompressed": 280,
+        "compressed": 172
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "uncompressed": 281,
+        "compressed": 278
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "uncompressed": 432,
+        "compressed": 437
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "uncompressed": 651,
+        "compressed": 656
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "uncompressed": 785,
+        "compressed": 790
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "uncompressed": 1526,
+        "compressed": 1489
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "uncompressed": 1731,
+        "compressed": 1694
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+        "uncompressed": 229,
+        "compressed": 140
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+        "uncompressed": 228,
+        "compressed": 216
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 178,
+        "compressed": 177
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 492,
+        "compressed": 497
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "uncompressed": 243,
+        "compressed": 241
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "uncompressed": 183,
+        "compressed": 183
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "uncompressed": 480,
+        "compressed": 485
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_black_16dp.png",
+        "uncompressed": 333,
+        "compressed": 338
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_black_36dp.png",
+        "uncompressed": 652,
+        "compressed": 657
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_black_48dp.png",
+        "uncompressed": 887,
+        "compressed": 892
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_half_black_16dp.png",
+        "uncompressed": 235,
+        "compressed": 240
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_half_black_36dp.png",
+        "uncompressed": 421,
+        "compressed": 426
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_ic_star_half_black_48dp.png",
+        "uncompressed": 548,
+        "compressed": 553
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+        "uncompressed": 167,
+        "compressed": 106
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+        "uncompressed": 966,
+        "compressed": 913
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_popup_background_mtrl_mult.9.png",
+        "uncompressed": 1544,
+        "compressed": 1513
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+        "uncompressed": 267,
+        "compressed": 272
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "uncompressed": 267,
+        "compressed": 272
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "uncompressed": 391,
+        "compressed": 396
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+        "uncompressed": 208,
+        "compressed": 142
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+        "uncompressed": 198,
+        "compressed": 131
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 448,
+        "compressed": 391
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "uncompressed": 618,
+        "compressed": 563
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "uncompressed": 194,
+        "compressed": 131
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_left_mtrl_dark.png",
+        "uncompressed": 336,
+        "compressed": 338
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_left_mtrl_light.png",
+        "uncompressed": 335,
+        "compressed": 340
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_middle_mtrl_dark.png",
+        "uncompressed": 583,
+        "compressed": 588
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_middle_mtrl_light.png",
+        "uncompressed": 585,
+        "compressed": 590
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_right_mtrl_dark.png",
+        "uncompressed": 319,
+        "compressed": 320
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_text_select_handle_right_mtrl_light.png",
+        "uncompressed": 318,
+        "compressed": 320
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+        "uncompressed": 189,
+        "compressed": 128
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+        "uncompressed": 187,
+        "compressed": 129
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+        "uncompressed": 184,
+        "compressed": 122
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+        "uncompressed": 182,
+        "compressed": 122
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/ai_war_foreground.png",
+        "uncompressed": 29259,
+        "compressed": 29017
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/ai_war_monochrome.png",
+        "uncompressed": 2484,
+        "compressed": 2114
+      },
+      {
+        "path": "base/res/drawable-xhdpi-v4/common_full_open_on_phone.png",
+        "uncompressed": 489,
+        "compressed": 371
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+        "uncompressed": 286,
+        "compressed": 172
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "uncompressed": 307,
+        "compressed": 285
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "uncompressed": 593,
+        "compressed": 598
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "uncompressed": 984,
+        "compressed": 989
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "uncompressed": 1208,
+        "compressed": 1213
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "uncompressed": 2463,
+        "compressed": 2425
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "uncompressed": 2834,
+        "compressed": 2795
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+        "uncompressed": 237,
+        "compressed": 149
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+        "uncompressed": 224,
+        "compressed": 202
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 263,
+        "compressed": 253
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 710,
+        "compressed": 715
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "uncompressed": 348,
+        "compressed": 339
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "uncompressed": 262,
+        "compressed": 264
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "uncompressed": 700,
+        "compressed": 705
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_black_16dp.png",
+        "uncompressed": 459,
+        "compressed": 464
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_black_36dp.png",
+        "uncompressed": 983,
+        "compressed": 988
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_black_48dp.png",
+        "uncompressed": 1291,
+        "compressed": 1296
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_half_black_16dp.png",
+        "uncompressed": 309,
+        "compressed": 314
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_half_black_36dp.png",
+        "uncompressed": 577,
+        "compressed": 573
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_ic_star_half_black_48dp.png",
+        "uncompressed": 789,
+        "compressed": 794
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+        "uncompressed": 171,
+        "compressed": 110
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+        "uncompressed": 1779,
+        "compressed": 1742
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_popup_background_mtrl_mult.9.png",
+        "uncompressed": 2305,
+        "compressed": 2262
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+        "uncompressed": 322,
+        "compressed": 327
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "uncompressed": 403,
+        "compressed": 408
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "uncompressed": 595,
+        "compressed": 600
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+        "uncompressed": 210,
+        "compressed": 145
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+        "uncompressed": 207,
+        "compressed": 143
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 524,
+        "compressed": 463
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "uncompressed": 851,
+        "compressed": 805
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "uncompressed": 204,
+        "compressed": 143
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl_dark.png",
+        "uncompressed": 420,
+        "compressed": 385
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl_light.png",
+        "uncompressed": 420,
+        "compressed": 385
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl_dark.png",
+        "uncompressed": 752,
+        "compressed": 757
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl_light.png",
+        "uncompressed": 753,
+        "compressed": 758
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl_dark.png",
+        "uncompressed": 422,
+        "compressed": 385
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl_light.png",
+        "uncompressed": 422,
+        "compressed": 387
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+        "uncompressed": 199,
+        "compressed": 137
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+        "uncompressed": 200,
+        "compressed": 141
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+        "uncompressed": 187,
+        "compressed": 127
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+        "uncompressed": 186,
+        "compressed": 128
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/ai_war_foreground.png",
+        "uncompressed": 60022,
+        "compressed": 59460
+      },
+      {
+        "path": "base/res/drawable-xxhdpi-v4/ai_war_monochrome.png",
+        "uncompressed": 4088,
+        "compressed": 3419
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "uncompressed": 275,
+        "compressed": 237
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "uncompressed": 476,
+        "compressed": 421
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "uncompressed": 785,
+        "compressed": 790
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "uncompressed": 946,
+        "compressed": 951
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "uncompressed": 2505,
+        "compressed": 2470
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "uncompressed": 2816,
+        "compressed": 2783
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "uncompressed": 327,
+        "compressed": 298
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "uncompressed": 910,
+        "compressed": 915
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "uncompressed": 461,
+        "compressed": 430
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "uncompressed": 305,
+        "compressed": 303
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "uncompressed": 899,
+        "compressed": 904
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_black_16dp.png",
+        "uncompressed": 599,
+        "compressed": 604
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_black_36dp.png",
+        "uncompressed": 1269,
+        "compressed": 1274
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_black_48dp.png",
+        "uncompressed": 1680,
+        "compressed": 1685
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_half_black_16dp.png",
+        "uncompressed": 376,
+        "compressed": 381
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_half_black_36dp.png",
+        "uncompressed": 760,
+        "compressed": 765
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_ic_star_half_black_48dp.png",
+        "uncompressed": 991,
+        "compressed": 972
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "uncompressed": 415,
+        "compressed": 420
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "uncompressed": 631,
+        "compressed": 636
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "uncompressed": 430,
+        "compressed": 360
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "uncompressed": 813,
+        "compressed": 770
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "uncompressed": 202,
+        "compressed": 134
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_text_select_handle_left_mtrl_dark.png",
+        "uncompressed": 513,
+        "compressed": 480
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_text_select_handle_left_mtrl_light.png",
+        "uncompressed": 513,
+        "compressed": 481
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_text_select_handle_right_mtrl_dark.png",
+        "uncompressed": 513,
+        "compressed": 480
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/abc_text_select_handle_right_mtrl_light.png",
+        "uncompressed": 513,
+        "compressed": 481
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/ai_war_foreground.png",
+        "uncompressed": 101501,
+        "compressed": 100360
+      },
+      {
+        "path": "base/res/drawable-xxxhdpi-v4/ai_war_monochrome.png",
+        "uncompressed": 1317,
+        "compressed": 1229
+      },
+      {
+        "path": "base/res/drawable/abc_btn_borderless_material.xml",
+        "uncompressed": 736,
+        "compressed": 269
+      },
+      {
+        "path": "base/res/drawable/abc_btn_check_material.xml",
+        "uncompressed": 512,
+        "compressed": 220
+      },
+      {
+        "path": "base/res/drawable/abc_btn_check_material_anim.xml",
+        "uncompressed": 1561,
+        "compressed": 440
+      },
+      {
+        "path": "base/res/drawable/abc_btn_default_mtrl_shape.xml",
+        "uncompressed": 1830,
+        "compressed": 504
+      },
+      {
+        "path": "base/res/drawable/abc_btn_radio_material.xml",
+        "uncompressed": 512,
+        "compressed": 224
+      },
+      {
+        "path": "base/res/drawable/abc_btn_radio_material_anim.xml",
+        "uncompressed": 1405,
+        "compressed": 434
+      },
+      {
+        "path": "base/res/drawable/abc_cab_background_internal_bg.xml",
+        "uncompressed": 290,
+        "compressed": 160
+      },
+      {
+        "path": "base/res/drawable/abc_cab_background_top_material.xml",
+        "uncompressed": 211,
+        "compressed": 131
+      },
+      {
+        "path": "base/res/drawable/abc_ratingbar_indicator_material.xml",
+        "uncompressed": 1038,
+        "compressed": 397
+      },
+      {
+        "path": "base/res/drawable/abc_ratingbar_material.xml",
+        "uncompressed": 1038,
+        "compressed": 397
+      },
+      {
+        "path": "base/res/drawable/abc_ratingbar_small_material.xml",
+        "uncompressed": 1038,
+        "compressed": 396
+      },
+      {
+        "path": "base/res/drawable/abc_seekbar_thumb_material.xml",
+        "uncompressed": 1639,
+        "compressed": 426
+      },
+      {
+        "path": "base/res/drawable/abc_seekbar_tick_mark_material.xml",
+        "uncompressed": 616,
+        "compressed": 262
+      },
+      {
+        "path": "base/res/drawable/abc_seekbar_track_material.xml",
+        "uncompressed": 1735,
+        "compressed": 546
+      },
+      {
+        "path": "base/res/drawable/abc_spinner_textfield_background_material.xml",
+        "uncompressed": 1655,
+        "compressed": 504
+      },
+      {
+        "path": "base/res/drawable/abc_switch_thumb_material.xml",
+        "uncompressed": 524,
+        "compressed": 227
+      },
+      {
+        "path": "base/res/drawable/abc_tab_indicator_material.xml",
+        "uncompressed": 488,
+        "compressed": 250
+      },
+      {
+        "path": "base/res/drawable/abc_text_cursor_material.xml",
+        "uncompressed": 457,
+        "compressed": 224
+      },
+      {
+        "path": "base/res/drawable/abc_textfield_search_material.xml",
+        "uncompressed": 1290,
+        "compressed": 335
+      },
+      {
+        "path": "base/res/drawable/abc_vector_test.xml",
+        "uncompressed": 666,
+        "compressed": 300
+      },
+      {
+        "path": "base/res/drawable/admob_close_button_black_circle_white_cross.xml",
+        "uncompressed": 1237,
+        "compressed": 447
+      },
+      {
+        "path": "base/res/drawable/admob_close_button_white_circle_black_cross.xml",
+        "uncompressed": 1242,
+        "compressed": 457
+      },
+      {
+        "path": "base/res/drawable/admob_close_button_white_cross.xml",
+        "uncompressed": 754,
+        "compressed": 326
+      },
+      {
+        "path": "base/res/drawable/btn_checkbox_checked_mtrl.xml",
+        "uncompressed": 3232,
+        "compressed": 823
+      },
+      {
+        "path": "base/res/drawable/btn_checkbox_checked_to_unchecked_mtrl_animation.xml",
+        "uncompressed": 1099,
+        "compressed": 354
+      },
+      {
+        "path": "base/res/drawable/btn_checkbox_unchecked_mtrl.xml",
+        "uncompressed": 3202,
+        "compressed": 808
+      },
+      {
+        "path": "base/res/drawable/btn_checkbox_unchecked_to_checked_mtrl_animation.xml",
+        "uncompressed": 1088,
+        "compressed": 330
+      },
+      {
+        "path": "base/res/drawable/btn_radio_off_mtrl.xml",
+        "uncompressed": 2020,
+        "compressed": 646
+      },
+      {
+        "path": "base/res/drawable/btn_radio_off_to_on_mtrl_animation.xml",
+        "uncompressed": 1031,
+        "compressed": 347
+      },
+      {
+        "path": "base/res/drawable/btn_radio_on_mtrl.xml",
+        "uncompressed": 1872,
+        "compressed": 614
+      },
+      {
+        "path": "base/res/drawable/btn_radio_on_to_off_mtrl_animation.xml",
+        "uncompressed": 1035,
+        "compressed": 347
+      },
+      {
+        "path": "base/res/drawable/gnt_outline_shape.xml",
+        "uncompressed": 489,
+        "compressed": 239
+      },
+      {
+        "path": "base/res/drawable/gnt_rounded_corners_shape.xml",
+        "uncompressed": 1058,
+        "compressed": 377
+      },
+      {
+        "path": "base/res/drawable/ic_launcher_background.xml",
+        "uncompressed": 586,
+        "compressed": 258
+      },
+      {
+        "path": "base/res/drawable/ic_launcher_foreground.xml",
+        "uncompressed": 283,
+        "compressed": 161
+      },
+      {
+        "path": "base/res/drawable/ic_launcher_monochrome.xml",
+        "uncompressed": 283,
+        "compressed": 161
+      },
+      {
+        "path": "base/res/drawable/logo_play_prism_24dp.xml",
+        "uncompressed": 1354,
+        "compressed": 532
+      },
+      {
+        "path": "base/res/drawable/offline_dialog_background.xml",
+        "uncompressed": 270,
+        "compressed": 164
+      },
+      {
+        "path": "base/res/drawable/offline_dialog_default_icon_42dp.xml",
+        "uncompressed": 1390,
+        "compressed": 545
+      },
+      {
+        "path": "base/res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_0.xml",
+        "uncompressed": 180,
+        "compressed": 113
+      },
+      {
+        "path": "base/res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_1.xml",
+        "uncompressed": 193,
+        "compressed": 119
+      },
+      {
+        "path": "base/res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml",
+        "uncompressed": 180,
+        "compressed": 113
+      },
+      {
+        "path": "base/res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml",
+        "uncompressed": 193,
+        "compressed": 119
+      },
+      {
+        "path": "base/res/interpolator/btn_radio_to_off_mtrl_animation_interpolator_0.xml",
+        "uncompressed": 186,
+        "compressed": 118
+      },
+      {
+        "path": "base/res/interpolator/btn_radio_to_on_mtrl_animation_interpolator_0.xml",
+        "uncompressed": 186,
+        "compressed": 118
+      },
+      {
+        "path": "base/res/interpolator/fast_out_slow_in.xml",
+        "uncompressed": 404,
+        "compressed": 163
+      },
+      {
+        "path": "base/res/layout/abc_search_dropdown_item_icons_2line.xml",
+        "uncompressed": 5031,
+        "compressed": 1106
+      },
+      {
+        "path": "base/res/layout/abc_search_view.xml",
+        "uncompressed": 9654,
+        "compressed": 1992
+      },
+      {
+        "path": "base/res/layout/abc_tooltip.xml",
+        "uncompressed": 2379,
+        "compressed": 667
+      },
+      {
+        "path": "base/res/layout/admob_empty_layout.xml",
+        "uncompressed": 546,
+        "compressed": 247
+      },
+      {
+        "path": "base/res/layout/gnt_medium_template_view.xml",
+        "uncompressed": 19652,
+        "compressed": 3129
+      },
+      {
+        "path": "base/res/layout/gnt_small_template_view.xml",
+        "uncompressed": 16185,
+        "compressed": 2601
+      },
+      {
+        "path": "base/res/layout/hsdp_service_prism_with_loading_indicator.xml",
+        "uncompressed": 2128,
+        "compressed": 703
+      },
+      {
+        "path": "base/res/layout/hsdp_shim_activity.xml",
+        "uncompressed": 374,
+        "compressed": 184
+      },
+      {
+        "path": "base/res/layout/medium_template_view_layout.xml",
+        "uncompressed": 639,
+        "compressed": 300
+      },
+      {
+        "path": "base/res/layout/offline_ads_dialog.xml",
+        "uncompressed": 3768,
+        "compressed": 970
+      },
+      {
+        "path": "base/res/layout/preference.xml",
+        "uncompressed": 5123,
+        "compressed": 1251
+      },
+      {
+        "path": "base/res/layout/sdk_loading_panel.xml",
+        "uncompressed": 2010,
+        "compressed": 763
+      },
+      {
+        "path": "base/res/layout/small_template_view_layout.xml",
+        "uncompressed": 635,
+        "compressed": 299
+      },
+      {
+        "path": "base/res/mipmap-anydpi-v21/ic_launcher_round.xml",
+        "uncompressed": 144,
+        "compressed": 117
+      },
+      {
+        "path": "base/res/mipmap-anydpi-v26/ic_launcher.xml",
+        "uncompressed": 592,
+        "compressed": 215
+      },
+      {
+        "path": "base/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+        "uncompressed": 592,
+        "compressed": 215
+      },
+      {
+        "path": "base/res/mipmap-hdpi-v4/ic_launcher.png",
+        "uncompressed": 9846,
+        "compressed": 9851
+      },
+      {
+        "path": "base/res/mipmap-mdpi-v4/ic_launcher.png",
+        "uncompressed": 4886,
+        "compressed": 4891
+      },
+      {
+        "path": "base/res/mipmap-xhdpi-v4/ic_launcher.png",
+        "uncompressed": 16351,
+        "compressed": 16356
+      },
+      {
+        "path": "base/res/mipmap-xxhdpi-v4/ic_launcher.png",
+        "uncompressed": 33586,
+        "compressed": 33601
+      },
+      {
+        "path": "base/res/mipmap-xxxhdpi-v4/ic_launcher.png",
+        "uncompressed": 56021,
+        "compressed": 56034
+      },
+      {
+        "path": "base/res/xml/backup_rules.xml",
+        "uncompressed": 496,
+        "compressed": 204
+      },
+      {
+        "path": "base/res/xml/data_extraction_rules.xml",
+        "uncompressed": 1019,
+        "compressed": 284
+      },
+      {
+        "path": "base/resources.pb",
+        "uncompressed": 443248,
+        "compressed": 144024
+      },
+      {
+        "path": "base/root/DebugProbesKt.bin",
+        "uncompressed": 1728,
+        "compressed": 777
+      },
+      {
+        "path": "base/root/META-INF/androidx.activity_activity-ktx.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.activity_activity.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.annotation_annotation-experimental.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.appcompat_appcompat-resources.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.appcompat_appcompat.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.arch.core_core-runtime.version",
+        "uncompressed": 67,
+        "compressed": 61
+      },
+      {
+        "path": "base/root/META-INF/androidx.asynclayoutinflater_asynclayoutinflater.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.biometric_biometric.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.browser_browser.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.constraintlayout_constraintlayout.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.coordinatorlayout_coordinatorlayout.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.core_core-ktx.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.core_core-viewtree.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.core_core.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.credentials_credentials-play-services-auth.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.credentials_credentials.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.cursoradapter_cursoradapter.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.customview_customview.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.datastore_datastore-core.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.datastore_datastore-preferences-core.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.datastore_datastore-preferences.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.datastore_datastore.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.documentfile_documentfile.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.drawerlayout_drawerlayout.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.exifinterface_exifinterface.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.fragment_fragment-ktx.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.fragment_fragment.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.interpolator_interpolator.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.legacy_legacy-support-core-ui.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.legacy_legacy-support-core-utils.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-livedata-core-ktx.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-livedata-core.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-livedata.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-process.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-runtime-ktx.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-runtime.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-service.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-viewmodel-ktx.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.lifecycle_lifecycle-viewmodel.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.loader_loader.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.localbroadcastmanager_localbroadcastmanager.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.preference_preference.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.print_print.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.privacysandbox.ads_ads-adservices-java.version",
+        "uncompressed": 13,
+        "compressed": 15
+      },
+      {
+        "path": "base/root/META-INF/androidx.privacysandbox.ads_ads-adservices.version",
+        "uncompressed": 13,
+        "compressed": 15
+      },
+      {
+        "path": "base/root/META-INF/androidx.profileinstaller_profileinstaller.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.recyclerview_recyclerview.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.room_room-runtime.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.savedstate_savedstate-ktx.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.savedstate_savedstate.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.slidingpanelayout_slidingpanelayout.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.sqlite_sqlite-framework.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.sqlite_sqlite.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.startup_startup-runtime.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.swiperefreshlayout_swiperefreshlayout.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.tracing_tracing.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.transition_transition.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.vectordrawable_vectordrawable-animated.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.vectordrawable_vectordrawable.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.versionedparcelable_versionedparcelable.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.viewpager_viewpager.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.webkit_webkit.version",
+        "uncompressed": 7,
+        "compressed": 9
+      },
+      {
+        "path": "base/root/META-INF/androidx.window.extensions.core_core.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.window_window-java.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.window_window.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx.work_work-runtime.version",
+        "uncompressed": 6,
+        "compressed": 8
+      },
+      {
+        "path": "base/root/META-INF/androidx/annotation/annotation/LICENSE.txt",
+        "uncompressed": 10175,
+        "compressed": 3563
+      },
+      {
+        "path": "base/root/META-INF/androidx/constraintlayout/constraintlayout-core/LICENSE.txt",
+        "uncompressed": 10175,
+        "compressed": 3563
+      },
+      {
+        "path": "base/root/META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt",
+        "uncompressed": 10175,
+        "compressed": 3563
+      },
+      {
+        "path": "base/root/META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt",
+        "uncompressed": 10175,
+        "compressed": 3563
+      },
+      {
+        "path": "base/root/META-INF/com/android/build/gradle/app-metadata.properties",
+        "uncompressed": 56,
+        "compressed": 51
+      },
+      {
+        "path": "base/root/META-INF/kotlinx_coroutines_android.version",
+        "uncompressed": 5,
+        "compressed": 7
+      },
+      {
+        "path": "base/root/META-INF/kotlinx_coroutines_core.version",
+        "uncompressed": 5,
+        "compressed": 7
+      },
+      {
+        "path": "base/root/META-INF/services/h8.a",
+        "uncompressed": 5,
+        "compressed": 7
+      },
+      {
+        "path": "base/root/META-INF/services/h8.b",
+        "uncompressed": 5,
+        "compressed": 7
+      },
+      {
+        "path": "base/root/META-INF/version-control-info.textproto",
+        "uncompressed": 46,
+        "compressed": 48
+      },
+      {
+        "path": "base/root/billing.properties",
+        "uncompressed": 50,
+        "compressed": 37
+      },
+      {
+        "path": "base/root/firebase-encoders-json.properties",
+        "uncompressed": 82,
+        "compressed": 53
+      },
+      {
+        "path": "base/root/firebase-encoders-proto.properties",
+        "uncompressed": 84,
+        "compressed": 54
+      },
+      {
+        "path": "base/root/firebase-encoders.properties",
+        "uncompressed": 72,
+        "compressed": 48
+      },
+      {
+        "path": "base/root/googleid.properties",
+        "uncompressed": 52,
+        "compressed": 38
+      },
+      {
+        "path": "base/root/hsdp.properties",
+        "uncompressed": 44,
+        "compressed": 34
+      },
+      {
+        "path": "base/root/kotlin-tooling-metadata.json",
+        "uncompressed": 626,
+        "compressed": 282
+      },
+      {
+        "path": "base/root/kotlin/annotation/annotation.kotlin_builtins",
+        "uncompressed": 1022,
+        "compressed": 542
+      },
+      {
+        "path": "base/root/kotlin/collections/collections.kotlin_builtins",
+        "uncompressed": 8625,
+        "compressed": 1890
+      },
+      {
+        "path": "base/root/kotlin/concurrent/atomics/atomics.kotlin_builtins",
+        "uncompressed": 2882,
+        "compressed": 1111
+      },
+      {
+        "path": "base/root/kotlin/coroutines/coroutines.kotlin_builtins",
+        "uncompressed": 139,
+        "compressed": 118
+      },
+      {
+        "path": "base/root/kotlin/internal/internal.kotlin_builtins",
+        "uncompressed": 596,
+        "compressed": 359
+      },
+      {
+        "path": "base/root/kotlin/kotlin.kotlin_builtins",
+        "uncompressed": 30920,
+        "compressed": 5503
+      },
+      {
+        "path": "base/root/kotlin/ranges/ranges.kotlin_builtins",
+        "uncompressed": 4353,
+        "compressed": 1380
+      },
+      {
+        "path": "base/root/kotlin/reflect/reflect.kotlin_builtins",
+        "uncompressed": 4859,
+        "compressed": 1447
+      },
+      {
+        "path": "base/root/play-services-ads-api.properties",
+        "uncompressed": 80,
+        "compressed": 51
+      },
+      {
+        "path": "base/root/play-services-ads-identifier.properties",
+        "uncompressed": 94,
+        "compressed": 59
+      },
+      {
+        "path": "base/root/play-services-ads.properties",
+        "uncompressed": 72,
+        "compressed": 49
+      },
+      {
+        "path": "base/root/play-services-appset.properties",
+        "uncompressed": 78,
+        "compressed": 52
+      },
+      {
+        "path": "base/root/play-services-auth-api-phone.properties",
+        "uncompressed": 94,
+        "compressed": 60
+      },
+      {
+        "path": "base/root/play-services-auth-base.properties",
+        "uncompressed": 86,
+        "compressed": 56
+      },
+      {
+        "path": "base/root/play-services-auth-blockstore.properties",
+        "uncompressed": 96,
+        "compressed": 61
+      },
+      {
+        "path": "base/root/play-services-auth.properties",
+        "uncompressed": 74,
+        "compressed": 48
+      },
+      {
+        "path": "base/root/play-services-base.properties",
+        "uncompressed": 74,
+        "compressed": 50
+      },
+      {
+        "path": "base/root/play-services-basement.properties",
+        "uncompressed": 82,
+        "compressed": 53
+      },
+      {
+        "path": "base/root/play-services-fido.properties",
+        "uncompressed": 74,
+        "compressed": 50
+      },
+      {
+        "path": "base/root/play-services-identity-credentials.properties",
+        "uncompressed": 122,
+        "compressed": 70
+      },
+      {
+        "path": "base/root/play-services-location.properties",
+        "uncompressed": 82,
+        "compressed": 53
+      },
+      {
+        "path": "base/root/play-services-measurement-base.properties",
+        "uncompressed": 98,
+        "compressed": 61
+      },
+      {
+        "path": "base/root/play-services-measurement-sdk-api.properties",
+        "uncompressed": 104,
+        "compressed": 64
+      },
+      {
+        "path": "base/root/play-services-places-placereport.properties",
+        "uncompressed": 102,
+        "compressed": 56
+      },
+      {
+        "path": "base/root/play-services-tasks.properties",
+        "uncompressed": 76,
+        "compressed": 51
+      },
+      {
+        "path": "base/root/transport-api.properties",
+        "uncompressed": 62,
+        "compressed": 44
+      },
+      {
+        "path": "base/root/transport-backend-cct.properties",
+        "uncompressed": 78,
+        "compressed": 52
+      },
+      {
+        "path": "base/root/transport-runtime.properties",
+        "uncompressed": 70,
+        "compressed": 48
+      },
+      {
+        "path": "base/root/user-messaging-platform.properties",
+        "uncompressed": 82,
+        "compressed": 54
+      },
+      {
+        "path": "META-INF/TOKENFRO.SF",
+        "uncompressed": 62389,
+        "compressed": 22883
+      },
+      {
+        "path": "META-INF/TOKENFRO.RSA",
+        "uncompressed": 1352,
+        "compressed": 1091
+      },
+      {
+        "path": "META-INF/MANIFEST.MF",
+        "uncompressed": 62340,
+        "compressed": 20820
+      }
+    ],
+    "download_estimate_bytes": 11742763
+  },
+  "download_reduction_bytes": 5284109,
+  "download_reduction_percent": 31.03,
+  "run_url": "https://github.com/torisKR/aiArena/actions/runs/35599552922",
+  "commit": "427511ebc02be60f066be7fbc3a961a3e97f06db",
+  "version_name": "1.3.1",
+  "version_code": 1789993688,
+  "method": "bundletool 1.18.3; representative arm64-v8a/ko/480dpi/API35 spec; debug-signed local analysis splits, no device touched. Estimate, not actual Play download or installed disk allocation.",
+  "warnings": [
+    "Play size warning may persist",
+    "jarsigner exit 0, jar verified; self-signed/no-timestamp and JarInputStream ZIP-order warnings. Original signed AAB not repacked."
+  ]
+}

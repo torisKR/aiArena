@@ -1,0 +1,6 @@
+package:com.knowledgebattle.app
+package:com.wakemission.wakeproof
+package:host.exp.exponent
+package:com.toris.Roomdoku.qa
+package:com.toris.pocket_sort
+package:com.toris.waxBalls

@@ -1,0 +1,59 @@
+--------- beginning of main
+09-21 23:31:10.390 13690 13690 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10246/pid_13690
+09-21 23:31:10.417 13690 13690 I Zygote  : Process 13690 created for com.toris.tokenfront.tokenfront
+09-21 23:31:10.418 13690 13690 I ront.tokenfront: Using generational CollectorTypeCMC GC.
+09-21 23:31:10.430 13690 13690 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+09-21 23:31:10.441 13690 13690 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+09-21 23:31:10.441 13690 13690 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+09-21 23:31:10.443 13690 13690 W ront.tokenfront: Failed to find entry 'classes.dex': Entry not found
+09-21 23:31:10.444 13690 13690 W ront.tokenfront: Failed to find entry 'classes.dex': Entry not found
+09-21 23:31:10.444 13690 13690 W ront.tokenfront: Failed to find entry 'classes.dex': Entry not found
+09-21 23:31:10.445 13690 13690 D nativeloader: Configuring clns-9 for other apk /data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/base.apk:/data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/split_config.arm64_v8a.apk:/data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/split_config.en.apk:/data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/split_config.xxhdpi.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/lib/arm64:/data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/base.apk!/lib/arm64-v8a:/data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/split_config.en.apk!/lib/arm
+09-21 23:31:10.450 13690 13690 V GraphicsEnvironment: Currently set values for:
+09-21 23:31:10.450 13690 13690 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+09-21 23:31:10.450 13690 13690 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+09-21 23:31:10.450 13690 13690 V GraphicsEnvironment: com.toris.tokenfront.tokenfront is not listed in per-application setting
+09-21 23:31:10.450 13690 13690 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+09-21 23:31:10.451 13690 13690 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+09-21 23:31:10.459 13690 13690 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+--------- beginning of system
+09-21 23:31:10.564 13690 13706 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+09-21 23:31:10.584 13690 13706 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+09-21 23:31:10.584 13690 13706 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+09-21 23:31:10.611 13690 13706 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+09-21 23:31:10.619 13690 13706 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+09-21 23:31:10.619 13690 13706 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+09-21 23:31:10.672 13690 13690 D DesktopExperienceFlags: Toggle override initialized to: false
+09-21 23:31:10.714 13690 13709 D nativeloader: Load /data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/split_config.arm64_v8a.apk!/lib/arm64-v8a/libflutter.so using class loader ns clns-9 (caller=/data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/base.apk): ok
+09-21 23:31:10.720 13690 13690 W ront.tokenfront: type=1400 audit(0.0:1174): avc:  denied  { read } for  name="max_map_count" dev="proc" ino=85729 scontext=u:r:untrusted_app_34:s0:c246,c256,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.toris.tokenfront.tokenfront
+09-21 23:31:10.723 13690 13710 D skia    : [SkFontMgr Android Parser] '/product/etc/fonts_customization.xml' could not be opened
+09-21 23:31:10.725 13690 13711 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+09-21 23:31:10.771 13690 13690 D nativeloader: Load /data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/split_config.arm64_v8a.apk!/lib/arm64-v8a/libdartjni.so using class loader ns clns-9 (caller=/data/app/~~qNj_RgySrJy6OwVzfwYL9Q==/com.toris.tokenfront.tokenfront-6d6TKiL-1jmd0LzRzrIkUQ==/base.apk): ok
+09-21 23:31:10.786 13690 13690 D CompatChangeReporter: Compat change id reported: 377864165; UID 10246; state: ENABLED
+09-21 23:31:10.789 13690 13690 W HWUI    : Unknown dataspace 0
+09-21 23:31:10.791 13690 13718 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+09-21 23:31:10.800 13690 13711 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+09-21 23:31:10.816 13690 13690 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@3a7023d
+09-21 23:31:10.820 13690 13690 I WindowExtensionsImpl: Initializing Window Extensions, vendor API level=10, activity embedding enabled=true
+09-21 23:31:10.824 13690 13690 W UiContextUtils: Requested context is a non-UI Context. Creating a UI-Context with display: 0. Context: Context=android.app.Application@52cce2f, of which baseContext=android.app.ContextImpl@2a409e1
+09-21 23:31:10.825 13690 13690 D VRI[MainActivity]: WindowInsets changed: 1280x2856 mandatorySystemGestures:[0,192,0,144] 
+09-21 23:31:10.825 13690 13690 D InsetsController: Setting requestedVisibleTypes to 496 (was 503)
+09-21 23:31:10.825 13690 13712 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+09-21 23:31:10.831 13690 13690 I Surface : Creating surface for consumer unnamed-13690-0 with slotExpansion=1 for 64 slots
+09-21 23:31:10.832 13690 13690 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+09-21 23:31:10.844 13690 13690 I Surface : Creating surface for consumer unnamed-13690-1 with slotExpansion=1 for 64 slots
+09-21 23:31:10.845 13690 13690 I Surface : Creating surface for consumer 3642f63 SurfaceView[com.toris.tokenfront.tokenfront/com.toris.tokenfront.tokenfront.MainActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+09-21 23:31:15.630 13690 13690 I Choreographer: Skipped 287 frames!  The application may be doing too much work on its main thread.
+09-21 23:31:15.654 13690 13690 D WindowLayoutComponentImpl: Register WindowLayoutInfoListener on Context=com.toris.tokenfront.tokenfront.MainActivity@f1b1419, of which baseContext=android.app.ContextImpl@b7e68ea
+09-21 23:31:15.895 13690 13690 D AudioSystem: onNewServiceWithAdapter: media.audio_flinger service obtained 0xb4007bca8e08e800
+09-21 23:31:15.935 13690 13690 D AudioSystem: getService: IAudioFlingerService retrieved: 0xb4007bcbfe0c6940  IAudioFlinger cached: 0xb4007bca8e08e800
+09-21 23:31:15.961 13690 13690 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+09-21 23:31:15.961 13690 13690 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+09-21 23:31:16.098 13690 13690 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.toris.tokenfront.tokenfront
+09-21 23:31:16.124 13690 13690 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+09-21 23:31:16.124 13690 13690 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+09-21 23:31:16.166 13690 13690 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+09-21 23:31:16.166 13690 13690 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+09-21 23:31:16.202 13690 13690 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+09-21 23:31:16.202 13690 13690 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+09-21 23:31:16.278 13690 13749 D ProfileInstaller: Skipping profile installation for com.toris.tokenfront.tokenfront

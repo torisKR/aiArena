@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/toris/projects/aiArena/tooling/test_release_room_constructor.py", line 41, in <module>
+    verify(args.bundle, args.dexdump)
+  File "/Users/toris/projects/aiArena/tooling/test_release_room_constructor.py", line 28, in verify
+    assert re.search(
+AssertionError: WorkDatabase_Impl public no-arg constructor removed by R8; Room startup will crash

@@ -287,6 +287,56 @@ final class TokenfrontRuntime extends ChangeNotifier {
     }
   }
 
+  Future<RewardedClaim> claimLobbyRewardedBonus({int bonusAmount = 100}) async {
+    record(
+      AnalyticsEvent.adEvent(
+        format: AnalyticsAdFormat.rewarded,
+        action: AnalyticsAdAction.rewardOptIn,
+      ),
+    );
+    try {
+      final result = await _withFullScreenAudio(
+        () => ads.showRewarded(
+          _adContext(
+            surface: AdSurface.lobby,
+            completedMatches: 10,
+          ),
+        ),
+      );
+      if (!result.rewardEarned) {
+        _recordAdResult(AnalyticsAdFormat.rewarded, result);
+        return RewardedClaim(
+          adResult: result,
+          credited: 0,
+          alreadyClaimed: false,
+        );
+      }
+      final credited = wallet.creditMatchReward(
+        baseAmount: bonusAmount,
+        rewardedAdCompleted: true,
+      );
+      _schedulePersist();
+      record(
+        AnalyticsEvent.adEvent(
+          format: AnalyticsAdFormat.rewarded,
+          action: AnalyticsAdAction.rewardEarned,
+        ),
+      );
+      notifyListeners();
+      return RewardedClaim(
+        adResult: result,
+        credited: credited,
+        alreadyClaimed: false,
+      );
+    } catch (_) {
+      return const RewardedClaim(
+        adResult: AdResult(AdStatus.failed),
+        credited: 0,
+        alreadyClaimed: false,
+      );
+    }
+  }
+
   Future<AdResult> requestBanner({
     required AdSurface surface,
     required int completedMatches,

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../app/tokenfront_runtime.dart';
 import '../design/tokens.dart';
 import '../economy/cosmetic_catalog.dart';
 import '../economy/war_token_wallet.dart';
@@ -10,6 +11,7 @@ Future<void> showSignalLocker({
   required BuildContext context,
   required WarTokenWallet wallet,
   required VoidCallback onWalletChanged,
+  Future<RewardedClaim> Function()? onClaimRewardedBonus,
 }) => showModalBottomSheet<void>(
   context: context,
   isScrollControlled: true,
@@ -17,20 +19,60 @@ Future<void> showSignalLocker({
   backgroundColor: Colors.transparent,
   barrierColor: TokenfrontColors.deepField.withValues(alpha: .78),
   builder: (context) =>
-      _SignalLocker(wallet: wallet, onWalletChanged: onWalletChanged),
+      _SignalLocker(
+        wallet: wallet,
+        onWalletChanged: onWalletChanged,
+        onClaimRewardedBonus: onClaimRewardedBonus,
+      ),
 );
 
 class _SignalLocker extends StatefulWidget {
-  const _SignalLocker({required this.wallet, required this.onWalletChanged});
+  const _SignalLocker({
+    required this.wallet,
+    required this.onWalletChanged,
+    this.onClaimRewardedBonus,
+  });
 
   final WarTokenWallet wallet;
   final VoidCallback onWalletChanged;
+  final Future<RewardedClaim> Function()? onClaimRewardedBonus;
 
   @override
   State<_SignalLocker> createState() => _SignalLockerState();
 }
 
 class _SignalLockerState extends State<_SignalLocker> {
+  bool _requestingAd = false;
+
+  Future<void> _watchAdForTokens() async {
+    if (_requestingAd || widget.onClaimRewardedBonus == null) return;
+    setState(() => _requestingAd = true);
+    try {
+      final claim = await widget.onClaimRewardedBonus!();
+      if (!mounted) return;
+      if (claim.earned) {
+        widget.onWalletChanged();
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              context.l10n.warTokensSecured(claim.credited),
+            ),
+          ),
+        );
+      } else {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              context.l10n.noRewardedAdMessage,
+            ),
+          ),
+        );
+      }
+    } finally {
+      if (mounted) setState(() => _requestingAd = false);
+    }
+  }
+
   void _act(CosmeticDefinition definition) {
     final item = definition.item;
     if (!widget.wallet.isUnlocked(item.id)) {
@@ -104,6 +146,16 @@ class _SignalLockerState extends State<_SignalLocker> {
                         style: TokenfrontType.instrument.copyWith(fontSize: 10),
                       ),
                     ),
+                    if (widget.onClaimRewardedBonus != null) ...[
+                      const SizedBox(width: 8),
+                      TacticalButton(
+                        label: _requestingAd ? '...' : '+100',
+                        icon: const Icon(Icons.play_circle_outline, size: 14),
+                        color: TokenfrontColors.volt,
+                        onPressed: _requestingAd ? null : _watchAdForTokens,
+                        semanticLabel: 'Watch ad for +100 tokens',
+                      ),
+                    ],
                     IconButton(
                       tooltip: context.l10n.closeSignalLocker,
                       onPressed: () => Navigator.pop(context),

@@ -1,0 +1,1 @@
+PASS: shipped WorkDatabase_Impl retains public no-arg constructor

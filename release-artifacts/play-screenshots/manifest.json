@@ -1,0 +1,163 @@
+{
+  "generated_at_utc": "2026-09-21T12:21:09.200920+00:00",
+  "package": "com.toris.tokenfront.tokenfront",
+  "device": "Samsung SM-F741N",
+  "installed_version": {
+    "versionName": "1.1.0",
+    "versionCode": 2,
+    "debuggable": true
+  },
+  "requested_latest_build": {
+    "versionName": "1.3.0",
+    "versionCode": 1789986566
+  },
+  "release_match_verified": false,
+  "upload_authorized": false,
+  "uploaded": false,
+  "count": 5,
+  "status": "Five genuine captures, format validated; publication requires release-version/content approval because installed build is older debug 1.1.0, not latest 1.3.0. No upgrade attempted.",
+  "requirements_source": "https://support.google.com/googleplay/android-developer/answer/9866151?hl=en",
+  "requirements_checked": "Official page fetched during this run: JPEG or 24-bit PNG without alpha; min dimension 320, max 3840, longest no more than twice shortest. Games recommendation guidance: at least three 16:9 landscape or 9:16 portrait screenshots at minimum 1920x1080 or 1080x1920. Padding meets file ratios but does not establish promotional eligibility.",
+  "preservation": "No uninstall, pm clear, save injection, purchases, ad clicks, account/privacy/consent or device display settings changes. Normal mission play completed OP-03 and may update game progress; no prior save removed. Device left on result screen.",
+  "blocked_scenes": [],
+  "caveats": [
+    "Installed title is TOKENFRONT, not verified current AI 전쟁 시뮬레이터 release.",
+    "Lobby/locker have tall-screen wrapping and naturally scrollable content; result has overlapping narrative and localization issue. These are authentic UI, not edited out.",
+    "Live WIN/OUT/LV labels are combat feedback: repository lib/game/tokenfront_game.dart declares combatWinCode and combatOutCode; not an injected debug overlay. Screenshot remains visibly busy.",
+    "No system/notification/private screen included.",
+    "Black padding preserves every source pixel without scaling; originals exceed allowed 2:1 ratio and are not upload files.",
+    "Contact sheet is review-only, not a Play screenshot."
+  ],
+  "screenshots": [
+    {
+      "scene": "Command deck / lobby",
+      "original": "originals/01-lobby.png",
+      "file": "play-ready/01-lobby.png",
+      "original_dimensions": [
+        1080,
+        2640
+      ],
+      "dimensions": [
+        1485,
+        2640
+      ],
+      "format": "PNG RGB 24-bit, no alpha",
+      "padding": {
+        "left": 202,
+        "top": 0,
+        "right": 203,
+        "bottom": 0,
+        "color": "#000000"
+      },
+      "transformation": "Opaque RGB conversion and black letterbox/pillarbox only; no crop, resize, overlay, or gameplay changes",
+      "sha256": "215f3305cbe8b3ee6137dc1f67e55b686eeae640c7012ac7e29cfa75d1851963",
+      "original_sha256": "e2fd4aee6dd09c86f438467b821707d8b741d5b6d5082dd9e31e0261fa81fe2a",
+      "source": "New adb exec-out screencap -p -d 4630946564756762243 capture from physical SM-F741N",
+      "vision_inspected": true
+    },
+    {
+      "scene": "Signal-recovery mission briefing",
+      "original": "originals/02-briefing.png",
+      "file": "play-ready/02-briefing.png",
+      "original_dimensions": [
+        2640,
+        1080
+      ],
+      "dimensions": [
+        2640,
+        1485
+      ],
+      "format": "PNG RGB 24-bit, no alpha",
+      "padding": {
+        "left": 0,
+        "top": 202,
+        "right": 0,
+        "bottom": 203,
+        "color": "#000000"
+      },
+      "transformation": "Opaque RGB conversion and black letterbox/pillarbox only; no crop, resize, overlay, or gameplay changes",
+      "sha256": "6685390098d0964b8def431a817f89422e4d16cf8779b118a7f29ac6738712f1",
+      "original_sha256": "be23539ca4452aa6d6f6a0dde37c6feb4e44936298c1c07ebbc8cd54ce8dff0e",
+      "source": "New adb exec-out screencap -p -d 4630946564756762243 capture from physical SM-F741N",
+      "vision_inspected": true
+    },
+    {
+      "scene": "Live automatic battle",
+      "original": "originals/03-live-battle.png",
+      "file": "play-ready/03-live-battle.png",
+      "original_dimensions": [
+        2640,
+        1080
+      ],
+      "dimensions": [
+        2640,
+        1485
+      ],
+      "format": "PNG RGB 24-bit, no alpha",
+      "padding": {
+        "left": 0,
+        "top": 202,
+        "right": 0,
+        "bottom": 203,
+        "color": "#000000"
+      },
+      "transformation": "Opaque RGB conversion and black letterbox/pillarbox only; no crop, resize, overlay, or gameplay changes",
+      "sha256": "b23f06ff1edc44b71e2e36a6b1f8cdf061088e2d0261ef8d712f760b7463c264",
+      "original_sha256": "f6f9f30c30ee7af904248f5b8c5f4cf4190a363c018d2577053b80bdb9ca566e",
+      "source": "New adb exec-out screencap -p -d 4630946564756762243 capture from physical SM-F741N",
+      "vision_inspected": true
+    },
+    {
+      "scene": "Actual OP-03 completion: 3/3 signals, 00:41",
+      "original": "originals/04-result.png",
+      "file": "play-ready/04-result.png",
+      "original_dimensions": [
+        2640,
+        1080
+      ],
+      "dimensions": [
+        2640,
+        1485
+      ],
+      "format": "PNG RGB 24-bit, no alpha",
+      "padding": {
+        "left": 0,
+        "top": 202,
+        "right": 0,
+        "bottom": 203,
+        "color": "#000000"
+      },
+      "transformation": "Opaque RGB conversion and black letterbox/pillarbox only; no crop, resize, overlay, or gameplay changes",
+      "sha256": "b723c5794c454c852d40e7b00d14013af3198b11bfd4e7a553acd483b06042b7",
+      "original_sha256": "23daa145f63394c041e0bea51b44d98c4b82a7a005730b085816d6cbb9eb88ba",
+      "source": "New adb exec-out screencap -p -d 4630946564756762243 capture from physical SM-F741N",
+      "vision_inspected": true
+    },
+    {
+      "scene": "Cosmetic signal locker, no real-money billing shown",
+      "original": "originals/05-locker.png",
+      "file": "play-ready/05-locker.png",
+      "original_dimensions": [
+        1080,
+        2640
+      ],
+      "dimensions": [
+        1485,
+        2640
+      ],
+      "format": "PNG RGB 24-bit, no alpha",
+      "padding": {
+        "left": 202,
+        "top": 0,
+        "right": 203,
+        "bottom": 0,
+        "color": "#000000"
+      },
+      "transformation": "Opaque RGB conversion and black letterbox/pillarbox only; no crop, resize, overlay, or gameplay changes",
+      "sha256": "4ca28a766a0a6f9bcee50ca98740975a9ca5d238f05e6b7bf4148ea4a5ac68fe",
+      "original_sha256": "6a8af16f7e2a9dde450aae4ba1b611ab3df69d754a0f7403034486c7b4effa50",
+      "source": "New adb exec-out screencap -p -d 4630946564756762243 capture from physical SM-F741N",
+      "vision_inspected": true
+    }
+  ]
+}
