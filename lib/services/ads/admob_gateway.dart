@@ -2,6 +2,9 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:google_mobile_ads/google_mobile_ads.dart';
+import 'package:purchases_flutter/purchases_flutter.dart' show AdFormat;
+
+import 'revenuecat_ads.dart';
 
 abstract interface class AdMobBannerHandle {
   BannerAd get ad;
@@ -88,8 +91,24 @@ final class GoogleMobileAdsGateway implements AdMobGateway {
       size: AdSize.banner,
       request: _adRequest,
       listener: BannerAdListener(
-        onAdLoaded: (_) => onLoaded(_GoogleBannerHandle(ad)),
-        onAdFailedToLoad: (failed, _) {
+        onAdLoaded: (_) {
+          RevenueCatAds.loaded(
+            ad,
+            format: AdFormat.banner,
+            placement: 'game_banner',
+          );
+          onLoaded(_GoogleBannerHandle(ad));
+        },
+        onAdImpression: RevenueCatAds.impression,
+        onAdClicked: RevenueCatAds.click,
+        onPaidEvent: RevenueCatAds.paid,
+        onAdFailedToLoad: (failed, error) {
+          RevenueCatAds.failedToLoad(
+            adUnitId,
+            error,
+            format: AdFormat.banner,
+            placement: 'game_banner',
+          );
           failed.dispose();
           onFailed();
         },
@@ -108,8 +127,23 @@ final class GoogleMobileAdsGateway implements AdMobGateway {
       adUnitId: adUnitId,
       request: _adRequest,
       adLoadCallback: InterstitialAdLoadCallback(
-        onAdLoaded: (ad) => onLoaded(_GoogleInterstitialHandle(ad)),
-        onAdFailedToLoad: (_) => onFailed(),
+        onAdLoaded: (ad) {
+          RevenueCatAds.loaded(
+            ad,
+            format: AdFormat.interstitial,
+            placement: 'game_interstitial',
+          );
+          onLoaded(_GoogleInterstitialHandle(ad));
+        },
+        onAdFailedToLoad: (error) {
+          RevenueCatAds.failedToLoad(
+            adUnitId,
+            error,
+            format: AdFormat.interstitial,
+            placement: 'game_interstitial',
+          );
+          onFailed();
+        },
       ),
     );
   }
@@ -124,8 +158,23 @@ final class GoogleMobileAdsGateway implements AdMobGateway {
       adUnitId: adUnitId,
       request: _adRequest,
       rewardedAdLoadCallback: RewardedAdLoadCallback(
-        onAdLoaded: (ad) => onLoaded(_GoogleRewardedHandle(ad)),
-        onAdFailedToLoad: (_) => onFailed(),
+        onAdLoaded: (ad) {
+          RevenueCatAds.loaded(
+            ad,
+            format: AdFormat.rewarded,
+            placement: 'bonus_rewarded',
+          );
+          onLoaded(_GoogleRewardedHandle(ad));
+        },
+        onAdFailedToLoad: (error) {
+          RevenueCatAds.failedToLoad(
+            adUnitId,
+            error,
+            format: AdFormat.rewarded,
+            placement: 'bonus_rewarded',
+          );
+          onFailed();
+        },
       ),
     );
   }
@@ -182,6 +231,8 @@ final class _GoogleInterstitialHandle implements AdMobInterstitialHandle {
     required void Function() onFailed,
   }) {
     _ad.fullScreenContentCallback = FullScreenContentCallback(
+      onAdImpression: RevenueCatAds.impression,
+      onAdClicked: RevenueCatAds.click,
       onAdDismissedFullScreenContent: (_) => onDismissed(),
       onAdFailedToShowFullScreenContent: (_, _) => onFailed(),
     );
@@ -208,6 +259,8 @@ final class _GoogleRewardedHandle implements AdMobRewardedHandle {
     required void Function() onFailed,
   }) {
     _ad.fullScreenContentCallback = FullScreenContentCallback(
+      onAdImpression: RevenueCatAds.impression,
+      onAdClicked: RevenueCatAds.click,
       onAdDismissedFullScreenContent: (_) => onDismissed(),
       onAdFailedToShowFullScreenContent: (_, _) => onFailed(),
     );
