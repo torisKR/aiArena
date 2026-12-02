@@ -31,6 +31,15 @@ class RevenueCatAds {
     required AdFormat format,
     required String placement,
   }) {
+    try {
+      _startSession(ad, format, placement);
+    } catch (error) {
+      // An ad object that cannot describe itself must not break the ad flow.
+      if (kDebugMode) debugPrint('RevenueCat ad event skipped: $error');
+    }
+  }
+
+  static void _startSession(Ad ad, AdFormat format, String placement) {
     final info = ad.responseInfo;
     final session = _Session(
       format: format,

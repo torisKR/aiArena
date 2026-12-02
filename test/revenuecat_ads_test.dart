@@ -75,6 +75,21 @@ void main() {
     expect(sent.map((e) => e.runtimeType), [AdLoadedData]);
   });
 
+  test('an ad that cannot describe itself never breaks loading', () async {
+    final broken = _BrokenAd();
+    expect(
+      () => RevenueCatAds.loaded(
+        broken,
+        format: AdFormat.rewarded,
+        placement: 'x',
+      ),
+      returnsNormally,
+    );
+    RevenueCatAds.impression(broken);
+    await pumpEventQueue();
+    expect(sent, isEmpty);
+  });
+
   test('failed load reports the AdMob error code', () async {
     RevenueCatAds.failedToLoad(
       'unit-2',
@@ -102,4 +117,9 @@ void main() {
     );
     await pumpEventQueue();
   });
+}
+
+class _BrokenAd extends Fake implements Ad {
+  @override
+  String get adUnitId => 'broken';
 }
